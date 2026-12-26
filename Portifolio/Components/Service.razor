@@ -1,0 +1,26 @@
+@* One problem I solve for a client: a picture on one side, a short text and two links on the other. *@
+<div class="@(Flip ? "light flip" : "light")" id="@Id">
+    @Picture
+    <div class="head">
+        <h2>@Title</h2>
+        <p class="lead">@Text</p>
+        <p class="acts"><a class="btn" href="#contact">@Ask</a><a href="@($"games/{Example}/")">@ExampleText</a></p>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string? Id { get; set; }
+    [Parameter, EditorRequired] public RenderFragment Title { get; set; } = default!;
+    [Parameter, EditorRequired] public string Text { get; set; } = "";
+
+    /// <summary>The text of the red button, which goes to the contact section.</summary>
+    [Parameter, EditorRequired] public string Ask { get; set; } = "";
+
+    /// <summary>The slug of the game that proves it.</summary>
+    [Parameter, EditorRequired] public string Example { get; set; } = "";
+    [Parameter, EditorRequired] public string ExampleText { get; set; } = "";
+
+    /// <summary>Puts the picture on the right.</summary>
+    [Parameter] public bool Flip { get; set; }
+    [Parameter, EditorRequired] public RenderFragment Picture { get; set; } = default!;
+}

@@ -1,0 +1,87 @@
+@page "/games/{Slug}"
+@inject GameCatalog Catalog
+@inject NavigationManager Navigation
+
+@if (game is not null)
+{
+    <PageTitle>@game.Title | Murilo Carvalho</PageTitle>
+    <HeadContent><meta name="description" content="@game.Summary"></HeadContent>
+
+    <article id="game" style="--c:@game.Color">
+        <section class="@(game.Cover is { Wide: true } ? "band top wide" : "band top")">
+            <div class="say">
+                <a class="back" href="#projects">All games</a>
+                <h1>@game.Title</h1>
+                <p class="lead">@game.Summary</p>
+                <p class="meta">@game.Credit<span class="eng"><EngineIcon Engine="@game.Engine" />@game.EngineDetails</span></p>
+                <p class="acts">
+                    @foreach (var link in game.Links)
+                    {
+                        <a class="btn" href="@link.Url"><Icon Shape="@Website.For(link.Url).Icon" />@link.Label</a>
+                    }
+                </p>
+            </div>
+            <div class="art">
+                @if (game.Cover is { } cover)
+                {
+                    <img src="img/@(cover.Picture).webp" alt="@cover.Alt" style="@cover.Style">
+                }
+                else
+                {
+                    <PongDrawing />
+                }
+            </div>
+        </section>
+
+        <section class="band did">
+            <h2>What I solved</h2>
+            <div class="@(game.PhoneScreens ? "tiles phone" : "tiles")" data-n="@game.Solved.Count">
+                @foreach (var solved in game.Solved)
+                {
+                    <figure>
+                        <span>
+                            <img src="img/@(solved.Picture).webp" alt="@solved.Alt" loading="lazy">
+                            @if (solved.SoundUrl is not null)
+                            {
+                                <a class="hear" href="@solved.SoundUrl" aria-label="Hear it in the trailer on YouTube"><Icon Shape="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15 9a4.200 4.200 0 0 1 0 6M17.500 6.500a7.800 7.800 0 0 1 0 11" />Hear it</a>
+                            }
+                        </span>
+                        <h3>@solved.Title</h3>
+                        <figcaption>@solved.Text</figcaption>
+                    </figure>
+                }
+            </div>
+            @if (game.ArtStationUrl is { } artStation)
+            {
+                <p class="acts"><a href="@artStation">See how it was made on ArtStation</a></p>
+            }
+        </section>
+
+        @if (game.ShowsPaintJobs)
+        {
+            <PaintJobs />
+        }
+    </article>
+
+    <SectionContent SectionName="scripts">
+        @if (game.ShowsPaintJobs)
+        {
+            <script src="lib/three.min.js" defer></script>
+            <script type="module" src="js/paint-jobs.js"></script>
+        }
+        <script type="module" src="js/pictures.js"></script>
+    </SectionContent>
+}
+
+@code {
+    [Parameter] public string Slug { get; set; } = "";
+
+    private Game? game;
+
+    protected override void OnInitialized()
+    {
+        game = Catalog.Find(Slug);
+        if (game is null)
+            Navigation.NotFound();
+    }
+}

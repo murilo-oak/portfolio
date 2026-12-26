@@ -1,0 +1,23 @@
+@if (Named)
+{
+    <svg viewBox="0 0 24 24" role="img" aria-label="Made with @Engine."><title>Made with @Engine</title><path d="@Shape" /></svg>
+}
+else
+{
+    <Icon Shape="@Shape" />
+}
+
+@code {
+    [Parameter, EditorRequired] public string Engine { get; set; } = "";
+
+    /// <summary>Says the name of the engine to screen readers. Leave it out when the name is written beside the icon.</summary>
+    [Parameter] public bool Named { get; set; }
+
+    private string Shape => Engine switch
+    {
+        "Godot" => IconShapes.Godot,
+        "Unity" => IconShapes.Unity,
+        "Unreal Engine" => IconShapes.Unreal,
+        _ => throw new ArgumentException($"No icon for the engine {Engine}."),
+    };
+}

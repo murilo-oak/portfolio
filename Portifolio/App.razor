@@ -1,6 +1,22 @@
-﻿<Router AppAssembly="@typeof(App).Assembly" NotFoundPage="typeof(Pages.NotFound)">
-    <Found Context="routeData">
-        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)"/>
-        <FocusOnNavigate RouteData="@routeData" Selector="h1" />
-    </Found>
-</Router>
+@inject SiteOptions Site
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <base href="@Site.BasePath">
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="apple-touch-icon" href="img/icon-180.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@@400;600&family=Gabarito:wght@@600;700&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+    <HeadOutlet />
+</head>
+<body>
+    <Router AppAssembly="typeof(App).Assembly" NotFoundPage="typeof(Pages.NotFound)">
+        <Found Context="route">
+            <RouteView RouteData="route" DefaultLayout="typeof(MainLayout)" />
+        </Found>
+    </Router>
+</body>
+</html>

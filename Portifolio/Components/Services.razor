@@ -1,0 +1,68 @@
+<section class="band" id="services">
+  <h2 class="hide">What I can do for you</h2>
+  <div class="main">
+    <div>
+      <h2>Your artistic vision, built into your project.</h2>
+      <p class="lead">You bring the vision, I make it work on screen. I also analyze and develop business software.</p>
+      <p class="acts"><a class="btn" href="#contact">Tell me about your project</a></p>
+    </div>
+    <figure id="style"><canvas id="styleCv" role="img" aria-label="A low-poly building, half as a plain gray model and half with the final painted style"></canvas>
+      <i id="cutLine" aria-hidden="true"></i><figcaption><span>Plain model</span><span>With the style</span></figcaption></figure>
+  </div>
+
+  <Service Text="I model and paint realistic assets that fit the world of your game." Ask="Tell me what you need" Example="duck-thief" ExampleText="See how I made the plant">
+    <Title>Going for realistic?</Title>
+    <Picture>
+    <figure class="cmp">
+      <Pigeons Place="one" Birds="near" />
+      <div class="scene"><img src="img/real.webp" width="1104" height="968" alt="An office corner in Duck Thief with a realistic monstera, a wall clock, yellow pipes and a sunny garden behind the wall" loading="lazy"></div>
+      <figcaption><span>A corner of Duck Thief</span></figcaption>
+    </figure>
+    </Picture>
+  </Service>
+
+  <Service Flip="true" Text="I give it a mood and show players where to look." Ask="Tell me about your scene" Example="witch-clicker" ExampleText="See how I lit this one">
+    <Title>Flat scene?<br>I can light it.</Title>
+    <Picture>
+    <Compare Before="Before" After="After" Label="Compare the scene before and after lighting">
+      <ChildContent>
+        <img src="img/witch-art.webp" width="1200" height="1052" alt="A witch's room in Witch Clicker after lighting: teal fog at the back and a pink glow over the cauldron">
+        <img class="before" src="img/light-1.webp" width="1200" height="1052" alt="The same room before lighting: flat colors, no shadows">
+      </ChildContent>
+    </Compare>
+    </Picture>
+  </Service>
+
+  <Service Text="I make the 3D art for your game, or rework the assets you already have until they match." Ask="Show me your prototype" Example="duck-thief" ExampleText="See more of my 3D art">
+    <Title>Still looks like a prototype?</Title>
+    <Picture>
+    <Compare Before="Prototype" After="Game" Label="Compare the prototype with the finished game" Rest="14" Wide="true">
+      <Above><Pigeons Place="two" Birds="side, near turned" /></Above>
+      <ChildContent>
+        <img src="img/proto-2.webp" width="1212" height="710" alt="The same moment in the finished game: brick buildings, shops, power lines and a detailed rider" loading="lazy">
+        <img class="before" src="img/proto-1.webp" width="1212" height="710" alt="An early prototype of Heist &amp; Rush: a rider made of boxes on an empty road over flat green" loading="lazy">
+      </ChildContent>
+    </Compare>
+    </Picture>
+  </Service>
+
+  <Service Flip="true" Text="Automatic fixes can make things pop right in front of the player. I speed your game up and keep the look you worked for." Ask="Tell me where it stutters" Example="heist-rush" ExampleText="See how I sped this one up">
+    <Title>Game running slow?</Title>
+    <Picture>
+    <Compare Id="run" Before="Automatic fix" After="Done with care" Label="Compare an automatic fix with my work" Rest="72" Still="true" Wide="true">
+      <Above><Pigeons Place="three" Birds="near, front turned, side turned" /></Above>
+      <ChildContent>
+        <canvas id="runCv" role="img" aria-label="A motorbike rides down a street. On the left, far buildings are flat, blurry pictures that suddenly turn into 3D. On the right, every building looks right all the way."></canvas>
+      </ChildContent>
+    </Compare>
+    </Picture>
+  </Service>
+
+  <Service Id="data" Text="I analyze your data, find the cause and help you solve it. For games and for traditional businesses too." Ask="Tell me the problem" Example="audio-pong" ExampleText="See how I studied players">
+    <Title>Have a problem you can’t figure out?</Title>
+    <Picture>
+    <figure class="ans"><p class="coo"><span>Yes, pigeons play games.<br>Are you pigeonphobic?</span><img src="img/pigeon.webp" width="232" height="232" alt="A pigeon from Heist &amp; Rush, looking annoyed" loading="lazy"></p><div aria-live="polite"><h3></h3></div><div class="plot"></div>
+      <div class="foot"><button type="button" id="closer"></button><figcaption>Example data.</figcaption></div></figure>
+    </Picture>
+  </Service>
+</section>

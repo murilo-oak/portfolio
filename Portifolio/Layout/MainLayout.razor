@@ -1,12 +1,32 @@
-﻿@inherits LayoutComponentBase
-<div class="page">
-    <div class="sidebar">
-        <NavMenu />
-    </div>
+@inherits LayoutComponentBase
 
-    <main>
-        <article class="content px-4">
-            @Body
-        </article>
-    </main>
-</div>
+<header>
+    <a href="#top" aria-label="Murilo Carvalho">Murilo<span class="last">&nbsp;Carvalho</span></a>
+    <nav aria-label="Sections">
+        <a href="#projects">Games</a>
+        <a href="#services">Services</a>
+        <a href="#carving">Carving</a>
+        <a href="@ContactLink">Contact</a>
+    </nav>
+</header>
+
+<main id="top">
+    @Body
+</main>
+
+<Contact />
+<SectionOutlet SectionName="scripts" />
+
+@code {
+    [Inject] private NavigationManager Navigation { get; set; } = default!;
+
+    // Every page ends with the contact section, so on the page of a game this link stays there.
+    private string ContactLink
+    {
+        get
+        {
+            var address = Navigation.ToBaseRelativePath(Navigation.Uri).TrimEnd('/');
+            return address.StartsWith("games/") ? $"{address}/#contact" : "#contact";
+        }
+    }
+}

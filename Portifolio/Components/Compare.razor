@@ -1,0 +1,31 @@
+@* Two pictures of the same scene, with a divider that the visitor drags. compare.js moves it. *@
+<figure class="cmp" id="@Id" data-rest="@Rest" data-still="@Still">
+    @Above
+    <div class="@(Wide ? "scene wide" : "scene")">
+        @ChildContent
+        <i aria-hidden="true"></i>
+        <input type="range" min="0" max="100" value="50" aria-label="@Label">
+    </div>
+    <figcaption><span>@Before</span><span>@After</span></figcaption>
+</figure>
+
+@code {
+    [Parameter] public string? Id { get; set; }
+    [Parameter, EditorRequired] public string Before { get; set; } = "";
+    [Parameter, EditorRequired] public string After { get; set; } = "";
+
+    /// <summary>What the divider does, for screen readers.</summary>
+    [Parameter, EditorRequired] public string Label { get; set; } = "";
+
+    /// <summary>Where the divider rests, from 0 to 100. It shows mostly the finished side.</summary>
+    [Parameter] public int Rest { get; set; } = 14;
+
+    /// <summary>The divider does not move by itself, because the scene already does.</summary>
+    [Parameter] public bool Still { get; set; }
+
+    [Parameter] public bool Wide { get; set; }
+    [Parameter] public RenderFragment? Above { get; set; }
+
+    /// <summary>The finished picture first, then the one with the class "before".</summary>
+    [Parameter, EditorRequired] public RenderFragment ChildContent { get; set; } = default!;
+}

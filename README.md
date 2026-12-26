@@ -1,18 +1,42 @@
 # Murilo Carvalho | Portfolio
- 
-.NET / C# developer with a background in computer graphics and Unity technical art.
- 
-Source code of my portfolio website, built with .NET 10 and Blazor WebAssembly.
- 
+
+.NET / C# developer with a background in computer graphics and technical art.
+
+This is the source code of my portfolio website. The pages are Razor components, and a small C# exporter saves each one as plain HTML.
+
+## Why static pages
+
+The first version ran on Blazor WebAssembly. A portfolio is mostly text and pictures, so visitors would wait for the .NET runtime to download before reading anything. Now .NET does its work once, at build time, and visitors get ready-made HTML.
+
+JavaScript runs only where the page needs it: the 3D scenes (Three.js), the before and after dividers, the example with data and the pigeons.
+
 ## Run locally
- 
-Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download). From the folder containing the `.csproj` file:
- 
+
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download). From the `Portifolio` folder:
+
 ```bash
 dotnet watch
 ```
- 
+
+To save the site as static files, in a new folder:
+
+```bash
+dotnet run -- export ../release
+```
+
+## Where things are
+
+| Folder | What it has |
+|---|---|
+| `Data/games.json` | The games. Each one becomes a card on the home page and a page of its own |
+| `Pages`, `Components`, `Layout` | The Razor components |
+| `Models` | The game, its links and the icons |
+| `SiteExporter.cs` | Saves every page as HTML |
+| `wwwroot` | Styles, scripts, pictures and 3D models |
+
+Each push to `main` or `master` publishes the site on GitHub Pages.
+
 ## Contact
- 
-- [LinkedIn](https://www.linkedin.com/in/murilocarvalho)
+
+- [LinkedIn](https://www.linkedin.com/in/murilo-carvalho/)
 - [ArtStation](https://www.artstation.com/murilo_oak)

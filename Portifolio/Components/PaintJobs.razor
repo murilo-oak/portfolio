@@ -1,0 +1,17 @@
+<section class="paint" id="paint"><div class="stage">
+  <canvas id="house" role="img" aria-label="A three-storey low-poly building turning as its colors change"></canvas>
+  <div class="words"><h2>One mesh.<br>Four paint jobs.</h2>
+    <p class="lead">I modeled this building once, then hand-painted four color variations in 128 px pixel art.</p>
+    <div class="swatches" role="group" aria-label="Building colors" id="swatches">
+      @foreach (var (name, color) in Paints)
+      {
+        <button type="button" style="--c:@color">@name</button>
+      }
+    </div></div>
+</div></section>
+
+@code {
+    // paint-jobs.js keeps the background of each one, in the same order.
+    private static readonly (string Name, string Color)[] Paints =
+        [("Red", "#a5272c"), ("Mustard", "#c0941a"), ("Navy", "#3a4059"), ("Green", "#6d7a2f")];
+}

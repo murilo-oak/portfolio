@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "heist-rush",
+    "title": "Heist & Rush",
+    "engine": "Godot",
+    "engineDetails": "Godot 4, WebGL2",
+    "role": "Technical Artist, 2026",
+    "credit": "Technical Artist, 2026",
+    "summary": "A low-poly motorbike runner with a DS‑era look. It runs in the browser.",
+    "color": "#b8201f",
+    "cover": {
+      "picture": "heist-art",
+      "alt": "Low-poly motorbike rider in front of two small buildings joined by power lines with pigeons",
+      "fit": "contain",
+      "background": "#f3efe6"
+    },
+    "cardAlt": "In the game, the rider reaches a crossing with cars, traffic lights and brick buildings on both sides",
+    "hasHoverPicture": true,
+    "links": [
+      {
+        "label": "Play on itch.io",
+        "url": "https://goblinwithsocks.itch.io/heist-n-rush"
+      },
+      {
+        "label": "View on ArtStation",
+        "url": "https://www.artstation.com/artwork/wOxAl9"
+      }
+    ],
+    "showsPaintJobs": true,
+    "solved": [
+      {
+        "title": "A DS-era look, live in a browser",
+        "text": "I set the style in Blender, then matched it in the game.",
+        "picture": "s/heist-1",
+        "alt": "The motorbike rides toward a crossing with cars and brick buildings"
+      },
+      {
+        "title": "About 270 draw calls, cut to 50",
+        "text": "Each color is one draw call. I profiled it with Intel VTune.",
+        "picture": "s/heist-3",
+        "alt": "Two frames of the street where each color is one draw call: 248 before, 36 now"
+      }
+    ]
+  },
+  {
+    "slug": "megabattle",
+    "title": "MegaBattle",
+    "engine": "Unity",
+    "engineDetails": "Unity",
+    "role": "Technical Artist, 2024–⁠25",
+    "credit": "Technical Artist at Cavylabs, 2024 to early 2025. Released in 2026.",
+    "summary": "A sci-fi roguelike where you assemble combat robots and fight with card decks.",
+    "color": "#1b1a1f",
+    "cover": {
+      "picture": "megabattle-arena",
+      "alt": "A red robot faces a blue crystal robot in a packed arena",
+      "position": "50% 40%",
+      "wide": true
+    },
+    "hasHoverPicture": true,
+    "links": [
+      {
+        "label": "View on Steam",
+        "url": "https://store.steampowered.com/app/1602030/MegaBattle/"
+      }
+    ],
+    "solved": [
+      {
+        "title": "Shaders that reach the art director’s vision",
+        "text": "I researched rendering techniques and wrote them in HLSL.",
+        "picture": "s/mega-1",
+        "alt": "A robot lands a glowing punch on a blue crystal robot in the arena"
+      },
+      {
+        "title": "Fights that are easy to read",
+        "text": "I reviewed character scale, effect size and color, and tuned the baked lighting.",
+        "picture": "s/mega-3",
+        "alt": "A blue crystal robot stands out against the dark arena"
+      }
+    ]
+  },
+  {
+    "slug": "witch-clicker",
+    "title": "Witch Clicker",
+    "engine": "Unity",
+    "engineDetails": "Unity, Crazy Web Game Jam 2024",
+    "role": "Technical Artist, 2024",
+    "credit": "Technical Artist, 2024",
+    "summary": "A cozy witch clicker that turns into wave survival, made in one week.",
+    "color": "#57367c",
+    "cover": {
+      "picture": "witch-art",
+      "alt": "A small witch at a bubbling cauldron, surrounded by pumpkins and candles"
+    },
+    "hasHoverPicture": true,
+    "links": [
+      {
+        "label": "Play on itch.io",
+        "url": "https://murilo-oak.itch.io/witch-clicker"
+      },
+      {
+        "label": "View on ArtStation",
+        "url": "https://www.artstation.com/artwork/K3kQ0B"
+      },
+      {
+        "label": "Watch the trailer",
+        "url": "https://youtu.be/ybmYNuWdoyk"
+      }
+    ],
+    "solved": [
+      {
+        "title": "A dark room that feels cozy",
+        "text": "Baked lights set the mood. Dynamic lights bring out the witch.",
+        "picture": "s/witch-1",
+        "alt": "The witch’s room split in two: flat, with no lighting, on the left, and finished on the right"
+      },
+      {
+        "title": "Different asset packs, one style",
+        "text": "I adapted the shaders of Stylized Dungeon Pack and KayKit.",
+        "picture": "s/witch-2",
+        "alt": "The battle garden, with purple stone and orange trees"
+      },
+      {
+        "title": "Spells and hits that players notice",
+        "text": "I customized the effects for spells and damage.",
+        "picture": "s/witch-3",
+        "alt": "The witch in battle, surrounded by skulls and pumpkins"
+      }
+    ]
+  },
+  {
+    "slug": "duck-thief",
+    "title": "Duck Thief",
+    "engine": "Unreal Engine",
+    "engineDetails": "Unreal Engine",
+    "role": "Developer and Technical Artist, 2024",
+    "credit": "Developer and Technical Artist, 2024",
+    "summary": "A game jam project that I later remastered in Unreal Engine.",
+    "color": "#2c6a45",
+    "cover": {
+      "picture": "duck",
+      "alt": "Scene from Duck Thief"
+    },
+    "hasHoverPicture": true,
+    "links": [
+      {
+        "label": "View on itch.io",
+        "url": "https://murilo-oak.itch.io/duck-thief"
+      },
+      {
+        "label": "View on ArtStation",
+        "url": "https://www.artstation.com/artwork/Ryk6ry"
+      }
+    ],
+    "solved": [
+      {
+        "title": "A jam game, remastered in Unreal",
+        "text": "Same game, with the care the jam had no time for.",
+        "picture": "duck-level",
+        "alt": "An office level seen from above, with guards, plants and yellow pipes"
+      },
+      {
+        "title": "Guards that get simpler from far away",
+        "text": "Five levels of detail for each one.",
+        "picture": "duck-lods",
+        "alt": "Five versions of the same guard, each with fewer polygons"
+      },
+      {
+        "title": "Its own hand-painted look",
+        "text": "Modeled in Blender and painted in Substance 3D Painter, with some Quixel assets.",
+        "picture": "duck-monstera",
+        "alt": "A monstera plant in the game, its painted texture and its high-poly leaf"
+      },
+      {
+        "title": "A whole elevator in one texture",
+        "text": "Everything fits in 1024 pixels.",
+        "picture": "duck-lift",
+        "alt": "The elevator in the game, its model and its texture layout"
+      }
+    ]
+  },
+  {
+    "slug": "audio-pong",
+    "title": "Audio Pong",
+    "engine": "Unity",
+    "engineDetails": "Unity, Android, in Portuguese",
+    "role": "Developer, 2022",
+    "credit": "Developer, 2022. My final project in Computer Science at UNESP.",
+    "summary": "Pong made for people with visual impairments. You can play it without seeing the screen.",
+    "color": "#1d4b45",
+    "hasHoverPicture": false,
+    "links": [
+      {
+        "label": "View on Game Jolt",
+        "url": "https://gamejolt.com/games/audio-pong/818729"
+      },
+      {
+        "label": "Read the thesis",
+        "url": "https://repositorio.unesp.br/handle/11449/239005",
+        "onCard": false
+      }
+    ],
+    "phoneScreens": true,
+    "solved": [
+      {
+        "title": "You can play it without seeing",
+        "text": "The game describes itself in Portuguese, so it starts by asking for headphones.",
+        "picture": "pong-1",
+        "alt": "Game screen with a large headphones icon and a message in Portuguese asking the player to use headphones"
+      },
+      {
+        "title": "A menu that is easy to see",
+        "text": "Few options, large, in high contrast.",
+        "picture": "pong-2",
+        "alt": "Main menu in Portuguese with three large options: play, tutorial and quit. Play is highlighted in red"
+      },
+      {
+        "title": "Tested with real players",
+        "text": "They called it intuitive and fun.",
+        "picture": "pong-3",
+        "alt": "A match on a phone: white paddles at the top and bottom, a red ball and the score"
+      }
+    ]
+  },
+  {
+    "slug": "dawns-lighthouse",
+    "title": "Dawn's Lighthouse",
+    "engine": "Unity",
+    "engineDetails": "Unity, Game Jaaj 5",
+    "role": "Programmer and Sound Designer, 2021",
+    "credit": "Enemy Programmer and Sound Designer, TeamShrimp, 2021",
+    "summary": "A 2D pixel art platformer. A stranded sailor must keep one oil lamp lit to survive the night in a haunted lighthouse.",
+    "color": "#17223f",
+    "cover": {
+      "picture": "dawn-sailor",
+      "alt": "The sailor stands by an oil barrel on a wooden platform, in a circle of warm light inside the dark lighthouse",
+      "position": "50% 50%",
+      "wide": true
+    },
+    "cardAlt": "A small sailboat glowing in the dark sea at night",
+    "hasHoverPicture": true,
+    "links": [
+      {
+        "label": "View on Game Jolt",
+        "url": "https://gamejolt.com/games/dawnslighthouse/574359"
+      },
+      {
+        "label": "Watch the trailer",
+        "url": "https://youtu.be/YbrODo8T8sQ"
+      }
+    ],
+    "solved": [
+      {
+        "title": "Ghosts that threaten the player",
+        "text": "I programmed the enemy behavior.",
+        "picture": "s/dawn-1",
+        "alt": "A black ghost with a long tail watches the sailor from a shelf while the sailor stands by an oil barrel"
+      },
+      {
+        "title": "The sound of the night",
+        "text": "I designed the sound: I chose the effects, made some of them and programmed when they play.",
+        "picture": "s/dawn-2",
+        "alt": "A small sailboat glowing in the dark sea",
+        "soundUrl": "https://youtu.be/YbrODo8T8sQ"
+      }
+    ]
+  }
+]

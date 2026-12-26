@@ -1,0 +1,18 @@
+@* Silent pigeons from Heist & Rush that stand on the pictures, until one of them talks in the Services section. *@
+<p class="birds @Place" aria-hidden="true">
+    @foreach (var bird in Birds.Split(',', StringSplitOptions.TrimEntries))
+    {
+        var pose = bird.Split(' ')[0];
+        <img src="img/pigeon-@(pose).webp" width="@Widths[pose]" height="220" alt="" class="@(bird.EndsWith(" turned") ? "turn" : null)" loading="lazy">
+    }
+</p>
+
+@code {
+    private static readonly Dictionary<string, int> Widths = new() { ["side"] = 191, ["near"] = 178, ["front"] = 160 };
+
+    /// <summary>Where the group stands. Each place is a class in site.css: one, two, three or last.</summary>
+    [Parameter, EditorRequired] public string Place { get; set; } = "";
+
+    /// <summary>The pose of each pigeon: side, near or front. Add "turned" to mirror it. Example: "side, near turned".</summary>
+    [Parameter, EditorRequired] public string Birds { get; set; } = "";
+}
