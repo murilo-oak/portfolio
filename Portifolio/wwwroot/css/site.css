@@ -1659,3 +1659,8 @@ img {
     margin-top: 0;
   }
 }
+
+.birds img,
+.coo img {
+  -webkit-tap-highlight-color: transparent;
+}
