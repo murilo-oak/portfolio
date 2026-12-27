@@ -7,8 +7,7 @@
         <a href="@(Language.Current.Folder)#services">@T["Services"]</a>
         <a href="@(Language.Current.Folder)#carving">@T["Carving"]</a>
         <a href="@ContactLink">@T["Contact"]</a>
-        <a class="lang" href="@OtherAddress" hreflang="@Other.Code" lang="@Other.Code" aria-label="@Other.Name" title="@Other.Name"
-           onclick="localStorage.setItem('language', '@Other.Code')">
+        <a class="lang" href="@OtherAddress" hreflang="@Other.Code" lang="@Other.Code" aria-label="@Other.Name" title="@Other.Name">
             @foreach (var language in Language.All)
             {
                 <span class="@(language == Other ? "other" : null)">@language.ShortName</span>

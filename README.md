@@ -12,7 +12,7 @@ JavaScript runs only where the page needs it: the 3D scenes (Three.js), the befo
 
 ## Two languages
 
-Every page exists in English and in Portuguese (`/pt/`). The code has the texts in English, and `Resources/Texts.pt-BR.resx` translates them through `IStringLocalizer`. A small script in `App.razor` opens the Portuguese page when the browser is in Portuguese, unless the visitor has chosen a language in the header.
+Every page exists in English and in Portuguese (`/pt/`). The code has the texts in English, and `Resources/Texts.pt-BR.resx` translates them through `IStringLocalizer`. The site opens in English, and a link in the header leads to the same page in the other language.
 
 ## Run locally
 
