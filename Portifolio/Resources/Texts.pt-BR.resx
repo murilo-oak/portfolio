@@ -39,8 +39,8 @@
   <data name="What I work with" xml:space="preserve">
     <value>Com o que eu trabalho</value>
   </data>
-  <data name="I've built C# software that monitors VR simulators and fixes problems before they cause downtime. I test fixes with real data before they reach every simulator. I also automated internal business processes with PostgreSQL and Docker. Before that, I worked on a game released on Steam." xml:space="preserve">
-    <value>Já criei software em C# que monitora simuladores de realidade virtual e corrige problemas antes que eles parem. Testo as correções com dados reais antes de levar para todos os simuladores. Também automatizei processos internos da empresa com PostgreSQL e Docker. Antes disso, trabalhei em um jogo lançado na Steam.</value>
+  <data name="I've built C# software that monitors VR simulators that pair Linux machines with Meta Quest headsets, and fixes problems before they cause downtime. I use Python and pandas to run statistical tests that show how well each fix works. I also automated internal business processes with PostgreSQL and Docker. Before that, I worked on a game released on Steam." xml:space="preserve">
+    <value>Já criei software em C# que monitora simuladores de realidade virtual que ligam máquinas Linux a headsets Meta Quest, e corrige problemas antes que eles parem. Uso Python e pandas em testes estatísticos para avaliar a eficácia das correções. Também automatizei processos internos da empresa com PostgreSQL e Docker. Antes disso, trabalhei em um jogo lançado na Steam.</value>
   </data>
   <data name="See what I did" xml:space="preserve">
     <value>Ver o que eu fiz</value>
