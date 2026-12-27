@@ -39,8 +39,8 @@
   <data name="What I work with" xml:space="preserve">
     <value>Com o que eu trabalho</value>
   </data>
-  <data name="I have worked with C# professionally since 2024." xml:space="preserve">
-    <value>Trabalho profissionalmente com C# desde 2024.</value>
+  <data name="I've built C# software that monitors VR simulators and fixes problems before they cause downtime. I test fixes with real data before they reach every simulator. I also automated internal business processes with PostgreSQL and Docker. Before that, I worked on a game released on Steam." xml:space="preserve">
+    <value>Já criei software em C# que monitora simuladores de realidade virtual e corrige problemas antes que eles parem. Testo as correções com dados reais antes de levar para todos os simuladores. Também automatizei processos internos da empresa com PostgreSQL e Docker. Antes disso, trabalhei em um jogo lançado na Steam.</value>
   </data>
   <data name="See what I did" xml:space="preserve">
     <value>Ver o que eu fiz</value>
