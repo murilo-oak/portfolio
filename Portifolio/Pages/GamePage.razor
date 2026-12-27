@@ -1,6 +1,7 @@
 @page "/games/{Slug}"
 @page "/pt/games/{Slug}"
 @inject GameCatalog Catalog
+@inject FileVersions Files
 @inject NavigationManager Navigation
 
 @if (game is not null)
@@ -67,10 +68,10 @@
     <SectionContent SectionName="scripts">
         @if (game.ShowsPaintJobs)
         {
-            <script src="lib/three.min.js" defer></script>
-            <script type="module" src="js/paint-jobs.js"></script>
+            <script src="@Files.AddressOf("lib/three.min.js")" defer></script>
+            <script type="module" src="@Files.AddressOf("js/paint-jobs.js")"></script>
         }
-        <script type="module" src="js/pictures.js"></script>
+        <script type="module" src="@Files.AddressOf("js/pictures.js")"></script>
     </SectionContent>
 }
 

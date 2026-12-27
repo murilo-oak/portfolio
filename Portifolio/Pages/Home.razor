@@ -1,5 +1,6 @@
 @page "/"
 @page "/pt"
+@inject FileVersions Files
 
 <PageTitle>@T["Murilo Carvalho portfolio"]</PageTitle>
 <HeadContent>
@@ -15,6 +16,6 @@
 </div>
 
 <SectionContent SectionName="scripts">
-    <script src="lib/three.min.js" defer></script>
-    <script type="module" src="js/home.js"></script>
+    <script src="@Files.AddressOf("lib/three.min.js")" defer></script>
+    <script type="module" src="@Files.AddressOf("js/home.js")"></script>
 </SectionContent>

@@ -14,6 +14,7 @@ var builder = WebApplication.CreateBuilder(export ? [] : args);
 builder.Services.AddRazorComponents();
 builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
 builder.Services.AddSingleton<GameCatalog>();
+builder.Services.AddSingleton<FileVersions>();
 builder.Services.AddSingleton(new SiteOptions(BasePath: export && args.Length > 2 ? args[2] : "/"));
 builder.Services.Configure<WebEncoderOptions>(options =>
     options.TextEncoderSettings = new TextEncoderSettings(UnicodeRanges.All));

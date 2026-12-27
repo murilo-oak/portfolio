@@ -1,4 +1,5 @@
 @inject SiteOptions Site
+@inject FileVersions Files
 @inject NavigationManager Navigation
 
 <!DOCTYPE html>
@@ -18,7 +19,8 @@
     <link rel="icon" type="image/png" href="img/icon.png">
     <link rel="apple-touch-icon" href="img/icon-180.png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@@400;600&family=Gabarito:wght@@600;700&display=swap">
-    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="@Files.AddressOf("css/site.css")">
+    <ImportMap ImportMapDefinition="Files.Scripts" />
     <HeadOutlet />
 </head>
 <body>
