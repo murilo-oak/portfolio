@@ -243,17 +243,17 @@
   <data name="Have a problem you can’t figure out?" xml:space="preserve">
     <value>Tem um problema que você não consegue decifrar?</value>
   </data>
+  <data name="Example data." xml:space="preserve">
+    <value>Dados de exemplo.</value>
+  </data>
   <data name="Yes, pigeons play games." xml:space="preserve">
     <value>Sim, pombos também jogam.</value>
   </data>
   <data name="Are you pigeonphobic?" xml:space="preserve">
-    <value>Você tem pombofobia?</value>
+    <value>Você é pombofóbico?</value>
   </data>
   <data name="A pigeon from Heist &amp; Rush, looking annoyed" xml:space="preserve">
     <value>Um pombo de Heist &amp; Rush com cara de poucos amigos</value>
-  </data>
-  <data name="Example data." xml:space="preserve">
-    <value>Dados de exemplo.</value>
   </data>
   <data name="A three-storey low-poly building turning as its colors change" xml:space="preserve">
     <value>Um prédio low-poly de três andares girando enquanto as cores mudam</value>

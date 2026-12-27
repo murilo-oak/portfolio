@@ -129,6 +129,8 @@ const place = () => {
 const set = v => {
   open = v;
   ans.classList.toggle('open', v);
+  // The pigeon speaks after the first answer, and what it said stays.
+  if (v) ans.classList.add('spoken');
   ans.querySelector('h3').textContent = text.say[+v];
   b.textContent = text.button[+v];
   ans.querySelector('figcaption').innerHTML =

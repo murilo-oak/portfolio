@@ -1231,6 +1231,28 @@ img {
     font-size: 12px;
   }
 }
+@media (max-width: 345px) {
+  .open .plot .top text {
+    font-size: 13.5px;
+  }
+}
+.ans:not(.spoken) .coo span {
+  visibility: hidden;
+  opacity: 0;
+  transform: scale(0.7);
+}
+.coo span {
+  transform-origin: 100% 60%;
+  transition:
+    transform 0.35s cubic-bezier(0.3, 1.7, 0.5, 1) 0.9s,
+    opacity 0.2s 0.9s,
+    visibility 0s 0.9s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .coo span {
+    transition: none;
+  }
+}
 .plot .top {
   transition: transform 0.7s cubic-bezier(0.3, 1, 0.5, 1);
 }
