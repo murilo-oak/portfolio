@@ -7,7 +7,7 @@
             }
             else
             {
-                <img src="@($"img/c/{Game.Slug}-800.webp")" srcset="@PictureSizes(Game.Slug)" sizes="@Sizes" alt="@T[Game.CardAlt ?? Game.Cover.Alt]">
+                <img src="@($"img/c/{Game.Slug}-800.webp")" srcset="@PictureSizes(Game.Slug)" sizes="@Sizes" alt="@T[Game.CardAlt ?? Game.Cover.Alt]" loading="lazy">
             }
             @if (Game.HasHoverPicture)
             {

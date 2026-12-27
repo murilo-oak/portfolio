@@ -4,7 +4,7 @@ import { buildHomeScenes } from './home-scenes.js';
 import './compare.js';
 import './race.js';
 import './pigeons.js';
-import './pictures.js';
+import { loadInOrder } from './pictures.js';
 
 // The second picture of each game loads only when a mouse or the keyboard reaches the list.
 const loadHoverPictures = () =>
@@ -23,4 +23,6 @@ buildHomeScenes()
   .then(() => {
     if (calm) redraw();
   })
-  .catch(e => console.error('3D models did not load', e));
+  .catch(e => console.error('3D models did not load', e))
+  // On a slow connection the street at the top comes first, then the pictures further down.
+  .finally(loadInOrder);
