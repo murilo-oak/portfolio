@@ -111,14 +111,35 @@
   <data name="Hornet, work in progress" xml:space="preserve">
     <value>Hornet, em andamento</value>
   </data>
-  <data name="What I can do for you" xml:space="preserve">
-    <value>O que posso fazer por você</value>
+  <data name="Need a service?" xml:space="preserve">
+    <value>Precisa de um serviço?</value>
+  </data>
+  <data name="Software" xml:space="preserve">
+    <value>Software</value>
+  </data>
+  <data name="I build fast, scalable software in C# and .NET: APIs, dashboards, automation and data analysis." xml:space="preserve">
+    <value>Crio software rápido e escalável em C# e .NET: APIs, painéis, automação e análise de dados.</value>
+  </data>
+  <data name="Technical art" xml:space="preserve">
+    <value>Technical art</value>
+  </data>
+  <data name="I make 3D art, shaders and lighting, and I speed up games. I work in Unity, Unreal Engine and Godot." xml:space="preserve">
+    <value>Faço arte 3D, shaders e iluminação, e deixo jogos mais rápidos. Trabalho com Unity, Unreal Engine e Godot.</value>
+  </data>
+  <data name="Tell me what you need" xml:space="preserve">
+    <value>Me conta do que você precisa</value>
+  </data>
+  <data name="Not sure what you need yet?" xml:space="preserve">
+    <value>Ainda não sabe do que precisa?</value>
+  </data>
+  <data name="Here are some ways I can help." xml:space="preserve">
+    <value>Veja como posso ajudar.</value>
   </data>
   <data name="Your artistic vision, built into your project." xml:space="preserve">
     <value>Sua visão artística, dentro do seu projeto.</value>
   </data>
-  <data name="You bring the vision, I make it work on screen. I also analyze and develop business software." xml:space="preserve">
-    <value>Você traz a visão, eu faço funcionar na tela. Também analiso e desenvolvo software para empresas.</value>
+  <data name="You bring the vision, I make it work on screen." xml:space="preserve">
+    <value>Você traz a visão, eu faço funcionar na tela.</value>
   </data>
   <data name="Tell me about your project" xml:space="preserve">
     <value>Me conta do seu projeto</value>
@@ -134,9 +155,6 @@
   </data>
   <data name="I model and paint realistic assets that fit the world of your game." xml:space="preserve">
     <value>Eu modelo e pinto assets realistas que combinam com o mundo do seu jogo.</value>
-  </data>
-  <data name="Tell me what you need" xml:space="preserve">
-    <value>Me conta do que você precisa</value>
   </data>
   <data name="See how I made the plant" xml:space="preserve">
     <value>Ver como fiz a planta</value>

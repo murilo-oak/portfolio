@@ -1734,6 +1734,56 @@ img {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* The opening of the services: what I offer, before the examples. */
+.offer {
+  margin-bottom: clamp(36px, 4vw, 56px);
+}
+/* Leads from the offer to the examples below it. */
+.bridge {
+  margin-top: clamp(64px, 8vw, 112px);
+  max-width: none;
+  font:
+    700 clamp(24px, 2.6vw, 36px)/1.2 Gabarito,
+    sans-serif;
+  letter-spacing: -0.01em;
+}
+.bridge span {
+  color: #6f6a5f;
+}
+.offers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 6vw;
+  margin: 36px 0 32px;
+}
+.offers > div {
+  border-top: 2px solid var(--ink);
+  padding-top: 18px;
+}
+.offers p {
+  margin-top: 12px;
+  max-width: 38ch;
+  font-size: clamp(18px, 1.7vw, 23px);
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+.offer .btn {
+  background: var(--red);
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .offers {
+    grid-template-columns: 1fr;
+    margin: 28px 0;
+  }
+}
+#services .main h2 {
+  font-size: clamp(32px, 4.2vw, 58px);
+}
+#services .main .lead {
+  text-wrap: balance;
+}
+
 /* What I work with: groups of tools, each with its icon. */
 #skills .lead {
   margin-top: 20px;
