@@ -396,14 +396,14 @@
   <data name="A robot lands a glowing punch on a blue crystal robot in the arena" xml:space="preserve">
     <value>Um robô acerta um soco brilhante num robô de cristal azul na arena</value>
   </data>
-  <data name="Fights that are easy to read" xml:space="preserve">
-    <value>Lutas fáceis de entender</value>
+  <data name="I lit the arenas and scenes" xml:space="preserve">
+    <value>Eu iluminei as arenas e as cenas</value>
   </data>
-  <data name="I reviewed character scale, effect size and color, and tuned the baked lighting." xml:space="preserve">
-    <value>Revisei a escala dos personagens, o tamanho e a cor dos efeitos, e ajustei a iluminação pré-calculada.</value>
+  <data name="I did their baked lighting and fixed its technical problems." xml:space="preserve">
+    <value>Fiz a iluminação baked delas e corrigi os problemas técnicos.</value>
   </data>
-  <data name="A blue crystal robot stands out against the dark arena" xml:space="preserve">
-    <value>Um robô de cristal azul se destaca na arena escura</value>
+  <data name="A blue crystal robot in the blue arena" xml:space="preserve">
+    <value>Um robô de cristal azul na arena azul</value>
   </data>
   <data name="Unity, Crazy Web Game Jam 2024" xml:space="preserve">
     <value>Unity, Crazy Web Game Jam 2024</value>
