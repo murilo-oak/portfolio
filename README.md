@@ -1,51 +1,41 @@
 # Murilo Carvalho | Portfolio
 
-.NET / C# developer with a background in computer graphics and technical art.
+**[murilo-oak.github.io/portfolio](https://murilo-oak.github.io/portfolio/)**
 
-This is the source code of my portfolio website. The pages are Razor components, and a small C# exporter saves each one as plain HTML.
+My games, my services and my wood carvings, in English and Portuguese. The street at the top comes from my game Heist &amp; Rush. I modeled it, and it runs live in the browser.
 
-## Why static pages
+Built with .NET 10, Razor components and Three.js.
 
-The first version ran on Blazor WebAssembly. A portfolio is mostly text and pictures, so visitors would wait for the .NET runtime to download before reading anything. Now .NET does its work once, at build time, and visitors get ready-made HTML.
+## Optimizing the street
 
-JavaScript runs only where the page needs it: the 3D scenes (Three.js), the before and after dividers, the example with data and the pigeons.
+| Per frame | Before | Now |
+|---|---|---|
+| Triangles | 43,488 | 9,764 |
+| Draw calls | 35 | 1 |
 
-## Two languages
+Same scene, shadows included, on a 1366 × 768 window.
 
-Every page exists in English and in Portuguese (`/pt/`). The code has the texts in English, and `Resources/Texts.pt-BR.resx` translates them through `IStringLocalizer`. The site opens in English, and a link in the header leads to the same page in the other language.
+- Buildings, poles, pigeons and motorbike share one mesh and one texture.
+- The camera never turns, so the triangles it can't see are gone and the shadows are baked.
+- When nothing moves, nothing is drawn.
 
-## Run locally
+The code is in [`home-scenes.js`](Portfolio/wwwroot/js/home-scenes.js).
 
-Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download). From the `Portifolio` folder:
+## No .NET in the browser
+
+It started as Blazor WebAssembly, but nobody should download a runtime to read a page. ASP.NET Core now runs only at build time, and [`SiteExporter.cs`](Portfolio/SiteExporter.cs) saves each page as HTML.
+
+## Run
+
+With the .NET 10 SDK, from the `Portfolio` folder:
 
 ```bash
-dotnet watch
+dotnet watch                      # develop
+dotnet run -- export ../release   # save the static site
 ```
 
-To save the site as static files, in a new folder:
+A push to `master` publishes it.
 
-```bash
-dotnet run -- export ../release
-```
+## License
 
-## Where things are
-
-| Folder | What it has |
-|---|---|
-| `Data/games.json` | The games. Each one becomes a card on the home page and a page of its own |
-| `Pages`, `Components`, `Layout` | The Razor components |
-| `Resources` | The Portuguese texts |
-| `Models` | The game, its links, the languages and the icons |
-| `SiteExporter.cs` | Saves every page as HTML |
-| `wwwroot` | Styles, scripts, pictures and 3D models |
-
-Each push to `main` or `master` publishes the site on GitHub Pages.
-
-## 3D models
-
-I created the 3D models in this repository. They may not be sold or distributed commercially, on their own or as part of another product, without my written permission. See [their license](Portifolio/wwwroot/models/LICENSE.txt).
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/murilo-carvalho/)
-- [ArtStation](https://www.artstation.com/murilo_oak)
+I made the 3D models, and they can't be sold or used commercially without my written permission. See the [license](Portfolio/wwwroot/models/LICENSE.txt).
