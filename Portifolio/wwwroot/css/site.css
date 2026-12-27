@@ -1105,6 +1105,14 @@ img {
   max-width: 29ch;
   text-wrap: balance;
 }
+.street .words p.talk {
+  margin-top: 12px;
+  max-width: none;
+  font-size: clamp(16px, 1.4vw, 19px);
+}
+.street .words p.talk a {
+  font-weight: 700;
+}
 .row .r {
   color: var(--ink);
 }

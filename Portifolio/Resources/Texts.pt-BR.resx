@@ -57,6 +57,12 @@
   <data name="Hi, I'm Murilo Carvalho." xml:space="preserve">
     <value>Oi, sou Murilo Carvalho.</value>
   </data>
+  <data name="Have a project or an idea?" xml:space="preserve">
+    <value>Tem um projeto ou uma ideia?</value>
+  </data>
+  <data name="Let's talk." xml:space="preserve">
+    <value>Vamos conversar.</value>
+  </data>
   <data name="See my games" xml:space="preserve">
     <value>Ver meus jogos</value>
   </data>
