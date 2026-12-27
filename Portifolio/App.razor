@@ -22,6 +22,9 @@
     <link rel="stylesheet" href="@Files.AddressOf("css/site.css")">
     <ImportMap ImportMapDefinition="Files.Scripts" />
     <HeadOutlet />
+    @* Visit counter without cookies. The version is pinned so the browser can verify the file. *@
+    <script data-goatcounter="https://murilo-oak.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js"
+            crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
 <body>
     <Router AppAssembly="typeof(App).Assembly" NotFoundPage="typeof(Pages.NotFound)">
