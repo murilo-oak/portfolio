@@ -1703,3 +1703,60 @@ img {
 .coo img {
   -webkit-tap-highlight-color: transparent;
 }
+
+/* What I work with: groups of tools, each with its icon. */
+#skills .lead {
+  margin-top: 20px;
+  max-width: 44ch;
+  text-wrap: pretty;
+}
+.areas {
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  justify-content: space-between;
+  gap: 44px 24px;
+  margin-top: 48px;
+}
+.areas > div {
+  padding-top: 18px;
+  border-top: 2px solid var(--ink);
+}
+.areas h3 {
+  font-size: 20px;
+}
+.areas ul {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.areas li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.25;
+}
+.areas svg {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+@media (max-width: 1100px) {
+  .areas {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .areas {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 20px;
+    margin-top: 44px;
+  }
+}
+@media (max-width: 345px) {
+  .areas h3 {
+    font-size: 18px;
+  }
+}

@@ -36,6 +36,12 @@
   <data name="Games I worked on" xml:space="preserve">
     <value>Jogos em que trabalhei</value>
   </data>
+  <data name="What I work with" xml:space="preserve">
+    <value>Com o que eu trabalho</value>
+  </data>
+  <data name="I have worked with C# professionally since 2024." xml:space="preserve">
+    <value>Trabalho profissionalmente com C# desde 2024.</value>
+  </data>
   <data name="See what I did" xml:space="preserve">
     <value>Ver o que eu fiz</value>
   </data>
@@ -284,6 +290,21 @@
   </data>
   <data name="Green" xml:space="preserve">
     <value>Verde</value>
+  </data>
+  <data name="Backend and web" xml:space="preserve">
+    <value>Backend e web</value>
+  </data>
+  <data name="Data" xml:space="preserve">
+    <value>Dados</value>
+  </data>
+  <data name="Infrastructure" xml:space="preserve">
+    <value>Infraestrutura</value>
+  </data>
+  <data name="Graphics" xml:space="preserve">
+    <value>Gráficos</value>
+  </data>
+  <data name="Art" xml:space="preserve">
+    <value>Arte</value>
   </data>
   <data name="Godot 4, WebGL2" xml:space="preserve">
     <value>Godot 4, WebGL2</value>

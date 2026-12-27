@@ -1,0 +1,67 @@
+@* The languages, engines and programs I work with, in groups. *@
+<section class="band" id="skills">
+    <h2>@T["What I work with"]</h2>
+    <p class="lead">@T["I have worked with C# professionally since 2024."]</p>
+    <div class="areas">
+        @foreach (var (area, tools) in Areas)
+        {
+            <div>
+                <h3>@T[area]</h3>
+                <ul>
+                    @foreach (var (name, shape) in tools)
+                    {
+                        <li><Icon Shape="@shape" />@T[name]</li>
+                    }
+                </ul>
+            </div>
+        }
+    </div>
+</section>
+
+@code {
+    private static readonly (string Area, (string Name, string Shape)[] Tools)[] Areas =
+    [
+        ("Backend and web",
+        [
+            ("C#", ToolShapes.CSharp),
+            (".NET", ToolShapes.DotNet),
+            ("Next.js", ToolShapes.NextJs),
+        ]),
+        ("Data",
+        [
+            ("PostgreSQL", ToolShapes.PostgreSql),
+            ("Redis", ToolShapes.Redis),
+            ("Python", ToolShapes.Python),
+            ("pandas", ToolShapes.Pandas),
+        ]),
+        ("Infrastructure",
+        [
+            ("Docker", ToolShapes.Docker),
+            ("AWS", ToolShapes.Aws),
+            ("Git", ToolShapes.Git),
+            ("GitHub Actions", ToolShapes.GitHubActions),
+        ]),
+        ("Games",
+        [
+            ("Unity", IconShapes.Unity),
+            ("Godot", IconShapes.Godot),
+            ("Unreal Engine", IconShapes.Unreal),
+            ("C++", ToolShapes.CPlusPlus),
+        ]),
+        ("Graphics",
+        [
+            ("OpenGL", ToolShapes.Teapot),
+            ("HLSL", ToolShapes.LitSphere),
+            ("GLSL", ToolShapes.Triangle),
+            ("Shader Graph", ToolShapes.Nodes),
+            ("RenderDoc", ToolShapes.Magnifier),
+            ("Intel VTune", ToolShapes.Profile),
+        ]),
+        ("Art",
+        [
+            ("Blender", ToolShapes.Blender),
+            ("Substance 3D Painter", ToolShapes.Adobe),
+            ("Aseprite", ToolShapes.Aseprite),
+        ]),
+    ];
+}
