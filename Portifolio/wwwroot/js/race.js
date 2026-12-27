@@ -1,19 +1,52 @@
 import { $ } from './common.js';
 
+// The texts of this example, in the language of the page.
+const TEXTS = {
+  en: {
+    say: [
+      'Fewer players finish the new tutorial. Is it worse?',
+      'No, it just had more beginners.\nBoth groups did better.',
+    ],
+    tutorials: ['Old tutorial', 'New tutorial'],
+    groups: ['Veterans', 'Beginners'],
+    gaveUp: 'gave up',
+    finished: 'finished',
+    button: ['Show me why', 'Take the hats off'],
+    hats: 'Crown: veterans. Eggshell: beginners.',
+    percent: '% = players who finished.',
+    example: 'Example data.',
+    label:
+      'Example with 20 players per tutorial. Old tutorial: 11 finished and 9 gave up. New tutorial: 8 finished and 12 gave up. Veterans who finished: 63% with the old one, 75% with the new one. Beginners who finished: 25% with the old one, 31% with the new one.',
+  },
+  'pt-BR': {
+    say: [
+      'Menos jogadores terminam o tutorial novo. Ele é pior?',
+      'Não, ele só teve mais iniciantes.\nOs dois grupos foram melhor.',
+    ],
+    tutorials: ['Tutorial antigo', 'Tutorial novo'],
+    groups: ['Veteranos', 'Iniciantes'],
+    gaveUp: 'desistiram',
+    finished: 'terminaram',
+    button: ['Me mostra por quê', 'Tirar os chapéus'],
+    hats: 'Coroa: veteranos. Casca de ovo: iniciantes.',
+    percent: '% = jogadores que terminaram.',
+    example: 'Dados de exemplo.',
+    label:
+      'Exemplo com 20 jogadores por tutorial. Tutorial antigo: 11 terminaram e 9 desistiram. Tutorial novo: 8 terminaram e 12 desistiram. Veteranos que terminaram: 63% no antigo, 75% no novo. Iniciantes que terminaram: 25% no antigo, 31% no novo.',
+  },
+};
+const text = TEXTS[document.documentElement.lang];
+
 // Statistics as a race: 20 players per tutorial run to a finish flag. The players are the pigeons from Heist & Rush. The ones who gave up fell asleep halfway.
 // The answer puts hats on the same pigeons: the old race was full of veterans, the new one is full of beginners.
 // Fewer finish the new one, yet each group does better, because it went mostly to beginners.
 const ans = $('.ans'),
   plot = $('.plot'),
-  b = $('#closer'),
-  SAY = [
-    'Fewer players finish the new tutorial. Is it worse?',
-    'No, it just had more beginners.\nBoth groups did better.',
-  ];
+  b = $('#closer');
 let open = false;
 const DATA = [
-    { name: 'Old tutorial', vets: [10, 16], news: [1, 4] },
-    { name: 'New tutorial', vets: [3, 4], news: [5, 16] },
+    { name: text.tutorials[0], vets: [10, 16], news: [1, 4] },
+    { name: text.tutorials[1], vets: [3, 4], news: [5, 16] },
   ],
   pct = ([a, n]) => Math.round((a / n) * 100) + '%';
 // The same game manual twice: worn, torn and taped, then brand new and shining
@@ -40,10 +73,10 @@ const people = DATA.map(({ vets, news }) => {
     for (let k = 0; k < n; k++) l.push({ v, k, back: k < back, i: at[+(k < back)]++ });
   return l.sort((a, b) => b.i - a.i);
 });
-plot.innerHTML = `<svg role="img" aria-label="Example with 20 players per tutorial. Old tutorial: 11 finished and 9 gave up. New tutorial: 8 finished and 12 gave up. Veterans who finished: 63% with the old one, 75% with the new one. Beginners who finished: 25% with the old one, 31% with the new one.">${DATA.map(
+plot.innerHTML = `<svg role="img" aria-label="${text.label}">${DATA.map(
   (d, c) => {
     const done = d.vets[0] + d.news[0];
-    return `<g class="lane"><g class="top"><g transform="translate(-5 0) scale(.74)">${BOOK[c]}</g><text x="46" y="23">${d.name}</text></g>${['vets', 'news'].map((g, i) => `<g class="tag"><image href="img/pigeon-head.webp" x="-13" y="-11.500" width="26" height="23"/>${HAT[i]}<text x="18" y="7"${c ? ' class="up"' : ''}><tspan class="unit">${['Veterans', 'Beginners'][i]} </tspan>${pct(d[g])}</text></g>`).join('')}<g class="race"><line stroke="#1b1a1f" stroke-width="3" stroke-linecap="round"/><g class="flag">${FLAG}</g><g class="zzz">${[0, 1, 2].map(k => `<text x="${k * 12}" y="${-k * 17}" style="font-size:${17 + k * 6}px;animation-delay:${k * 0.5}s">z</text>`).join('')}</g><text class="lost">${20 - done} gave up</text><text class="won" text-anchor="end">${done} finished</text></g>${people[c].map(p => `<g class="who${p.back ? ' back' : ''}"><image href="img/pigeon-${p.back ? 'head' : 'sleep'}.webp" x="-1" y="1" width="26" height="23"/><g transform="translate(12 12.5)"><g class="hat">${HAT[1 - p.v]}</g></g></g>`).join('')}</g>`;
+    return `<g class="lane"><g class="top"><g transform="translate(-5 0) scale(.74)">${BOOK[c]}</g><text x="46" y="23">${d.name}</text></g>${['vets', 'news'].map((g, i) => `<g class="tag"><image href="img/pigeon-head.webp" x="-13" y="-11.500" width="26" height="23"/>${HAT[i]}<text x="18" y="7"${c ? ' class="up"' : ''}><tspan class="unit">${text.groups[i]} </tspan>${pct(d[g])}</text></g>`).join('')}<g class="race"><line stroke="#1b1a1f" stroke-width="3" stroke-linecap="round"/><g class="flag">${FLAG}</g><g class="zzz">${[0, 1, 2].map(k => `<text x="${k * 12}" y="${-k * 17}" style="font-size:${17 + k * 6}px;animation-delay:${k * 0.5}s">z</text>`).join('')}</g><text class="lost">${20 - done} ${text.gaveUp}</text><text class="won" text-anchor="end">${done} ${text.finished}</text></g>${people[c].map(p => `<g class="who${p.back ? ' back' : ''}"><image href="img/pigeon-${p.back ? 'head' : 'sleep'}.webp" x="-1" y="1" width="26" height="23"/><g transform="translate(12 12.5)"><g class="hat">${HAT[1 - p.v]}</g></g></g>`).join('')}</g>`;
   },
 ).join('')}</svg>`;
 const svg = plot.firstChild,
@@ -96,11 +129,10 @@ const place = () => {
 const set = v => {
   open = v;
   ans.classList.toggle('open', v);
-  ans.querySelector('h3').textContent = SAY[+v];
-  b.textContent = v ? 'Take the hats off' : 'Show me why';
+  ans.querySelector('h3').textContent = text.say[+v];
+  b.textContent = text.button[+v];
   ans.querySelector('figcaption').innerHTML =
-    (v ? '<span class="hats">Crown: veterans. Eggshell: beginners. </span>% = players who finished. ' : '') +
-    'Example data.';
+    (v ? `<span class="hats">${text.hats} </span>${text.percent} ` : '') + text.example;
   place();
 };
 b.onclick = () => set(!open);

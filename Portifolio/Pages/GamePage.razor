@@ -1,30 +1,31 @@
 @page "/games/{Slug}"
+@page "/pt/games/{Slug}"
 @inject GameCatalog Catalog
 @inject NavigationManager Navigation
 
 @if (game is not null)
 {
     <PageTitle>@game.Title | Murilo Carvalho</PageTitle>
-    <HeadContent><meta name="description" content="@game.Summary"></HeadContent>
+    <HeadContent><meta name="description" content="@T[game.Summary]"></HeadContent>
 
     <article id="game" style="--c:@game.Color">
         <section class="@(game.Cover is { Wide: true } ? "band top wide" : "band top")">
             <div class="say">
-                <a class="back" href="#projects">All games</a>
+                <a class="back" href="@(Language.Current.Folder)#projects">@T["All games"]</a>
                 <h1>@game.Title</h1>
-                <p class="lead">@game.Summary</p>
-                <p class="meta">@game.Credit<span class="eng"><EngineIcon Engine="@game.Engine" />@game.EngineDetails</span></p>
+                <p class="lead">@T[game.Summary]</p>
+                <p class="meta">@T[game.Credit]<span class="eng"><EngineIcon Engine="@game.Engine" />@T[game.EngineDetails]</span></p>
                 <p class="acts">
                     @foreach (var link in game.Links)
                     {
-                        <a class="btn" href="@link.Url"><Icon Shape="@Website.For(link.Url).Icon" />@link.Label</a>
+                        <a class="btn" href="@link.Url"><Icon Shape="@Website.For(link.Url).Icon" />@T[link.Label]</a>
                     }
                 </p>
             </div>
             <div class="art">
                 @if (game.Cover is { } cover)
                 {
-                    <img src="img/@(cover.Picture).webp" alt="@cover.Alt" style="@cover.Style">
+                    <img src="img/@(cover.Picture).webp" alt="@T[cover.Alt]" style="@cover.Style">
                 }
                 else
                 {
@@ -34,26 +35,26 @@
         </section>
 
         <section class="band did">
-            <h2>What I solved</h2>
+            <h2>@T["What I solved"]</h2>
             <div class="@(game.PhoneScreens ? "tiles phone" : "tiles")" data-n="@game.Solved.Count">
                 @foreach (var solved in game.Solved)
                 {
                     <figure>
                         <span>
-                            <img src="img/@(solved.Picture).webp" alt="@solved.Alt" loading="lazy">
+                            <img src="img/@(solved.Picture).webp" alt="@T[solved.Alt]" loading="lazy">
                             @if (solved.SoundUrl is not null)
                             {
-                                <a class="hear" href="@solved.SoundUrl" aria-label="Hear it in the trailer on YouTube"><Icon Shape="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15 9a4.200 4.200 0 0 1 0 6M17.500 6.500a7.800 7.800 0 0 1 0 11" />Hear it</a>
+                                <a class="hear" href="@solved.SoundUrl" aria-label="@T["Hear it in the trailer on YouTube"]"><Icon Shape="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15 9a4.200 4.200 0 0 1 0 6M17.500 6.500a7.800 7.800 0 0 1 0 11" />@T["Hear it"]</a>
                             }
                         </span>
-                        <h3>@solved.Title</h3>
-                        <figcaption>@solved.Text</figcaption>
+                        <h3>@T[solved.Title]</h3>
+                        <figcaption>@T[solved.Text]</figcaption>
                     </figure>
                 }
             </div>
             @if (game.ArtStationUrl is { } artStation)
             {
-                <p class="acts"><a href="@artStation">See how it was made on ArtStation</a></p>
+                <p class="acts"><a href="@artStation">@T["See how it was made on ArtStation"]</a></p>
             }
         </section>
 

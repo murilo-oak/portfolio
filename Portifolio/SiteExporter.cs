@@ -12,11 +12,14 @@ public static class SiteExporter
         var games = app.Services.GetRequiredService<GameCatalog>().Games;
         var pages = new Dictionary<string, string>
         {
-            [""] = "index.html",
             ["not-found"] = "404.html",// GitHub Pages shows this file when an address does not exist
         };
-        foreach (var game in games)
-            pages[$"games/{game.Slug}"] = $"games/{game.Slug}/index.html";
+        foreach (var language in Language.All)
+        {
+            pages[language.Folder] = $"{language.Folder}index.html";
+            foreach (var game in games)
+                pages[$"{language.Folder}games/{game.Slug}"] = $"{language.Folder}games/{game.Slug}/index.html";
+        }
 
         if (Directory.Exists(folder) && Directory.EnumerateFileSystemEntries(folder).Any())
             throw new IOException($"{folder} is not empty. Choose a new folder.");

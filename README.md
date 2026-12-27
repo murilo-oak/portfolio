@@ -10,6 +10,10 @@ The first version ran on Blazor WebAssembly. A portfolio is mostly text and pict
 
 JavaScript runs only where the page needs it: the 3D scenes (Three.js), the before and after dividers, the example with data and the pigeons.
 
+## Two languages
+
+Every page exists in English and in Portuguese (`/pt/`). The code has the texts in English, and `Resources/Texts.pt-BR.resx` translates them through `IStringLocalizer`. A small script in `App.razor` opens the Portuguese page when the browser is in Portuguese, unless the visitor has chosen a language in the header.
+
 ## Run locally
 
 Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download). From the `Portifolio` folder:
@@ -30,7 +34,8 @@ dotnet run -- export ../release
 |---|---|
 | `Data/games.json` | The games. Each one becomes a card on the home page and a page of its own |
 | `Pages`, `Components`, `Layout` | The Razor components |
-| `Models` | The game, its links and the icons |
+| `Resources` | The Portuguese texts |
+| `Models` | The game, its links, the languages and the icons |
 | `SiteExporter.cs` | Saves every page as HTML |
 | `wwwroot` | Styles, scripts, pictures and 3D models |
 

@@ -1,11 +1,30 @@
 @inject SiteOptions Site
+@inject NavigationManager Navigation
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="@Language.Current.Code">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <base href="@Site.BasePath">
+    @if (Page != "not-found")
+    {
+        @foreach (var language in Language.All)
+        {
+            <link rel="alternate" hreflang="@language.Code" href="@(Site.Address + language.AddressOf(Page))">
+        }
+        <link rel="alternate" hreflang="x-default" href="@(Site.Address + Language.English.AddressOf(Page))">
+        @if (Language.Current == Language.English)
+        {
+            @* It comes before everything else, so nobody sees the page change language. The choice made in the header wins. *@
+            <script>
+                try {
+                    const language = localStorage.getItem('language') ?? navigator.language;
+                    if (/^pt/i.test(language)) location.replace('@Language.Portuguese.AddressOf(Page)' + location.search + location.hash);
+                } catch { /* The browser blocks storage, so the page stays in English. */ }
+            </script>
+        }
+    }
     <link rel="icon" type="image/png" href="img/icon.png">
     <link rel="apple-touch-icon" href="img/icon-180.png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@@400;600&family=Gabarito:wght@@600;700&display=swap">
@@ -20,3 +39,7 @@
     </Router>
 </body>
 </html>
+
+@code {
+    private string Page => Navigation.ToBaseRelativePath(Navigation.Uri);
+}

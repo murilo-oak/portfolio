@@ -1,11 +1,11 @@
 <section class="paint" id="paint"><div class="stage">
-  <canvas id="house" role="img" aria-label="A three-storey low-poly building turning as its colors change"></canvas>
-  <div class="words"><h2>One mesh.<br>Four paint jobs.</h2>
-    <p class="lead">I modeled this building once, then hand-painted four color variations in 128 px pixel art.</p>
-    <div class="swatches" role="group" aria-label="Building colors" id="swatches">
+  <canvas id="house" role="img" aria-label="@T["A three-storey low-poly building turning as its colors change"]"></canvas>
+  <div class="words"><h2>@T["One mesh."]<br>@T["Four paint jobs."]</h2>
+    <p class="lead">@T["I modeled this building once, then hand-painted four color variations in 128 px pixel art."]</p>
+    <div class="swatches" role="group" aria-label="@T["Building colors"]" id="swatches">
       @foreach (var (name, color) in Paints)
       {
-        <button type="button" style="--c:@color">@name</button>
+        <button type="button" style="--c:@color">@T[name]</button>
       }
     </div></div>
 </div></section>

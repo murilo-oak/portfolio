@@ -1,12 +1,19 @@
 @inherits LayoutComponentBase
 
 <header>
-    <a href="#top" aria-label="Murilo Carvalho">Murilo<span class="last">&nbsp;Carvalho</span></a>
-    <nav aria-label="Sections">
-        <a href="#projects">Games</a>
-        <a href="#services">Services</a>
-        <a href="#carving">Carving</a>
-        <a href="@ContactLink">Contact</a>
+    <a href="@(Language.Current.Folder)#top" aria-label="Murilo Carvalho">Murilo<span class="last">&nbsp;Carvalho</span></a>
+    <nav aria-label="@T["Sections"]">
+        <a href="@(Language.Current.Folder)#projects">@T["Games"]</a>
+        <a href="@(Language.Current.Folder)#services">@T["Services"]</a>
+        <a href="@(Language.Current.Folder)#carving">@T["Carving"]</a>
+        <a href="@ContactLink">@T["Contact"]</a>
+        <a class="lang" href="@OtherAddress" hreflang="@Other.Code" lang="@Other.Code" aria-label="@Other.Name" title="@Other.Name"
+           onclick="localStorage.setItem('language', '@Other.Code')">
+            @foreach (var language in Language.All)
+            {
+                <span class="@(language == Other ? "other" : null)">@language.ShortName</span>
+            }
+        </a>
     </nav>
 </header>
 
@@ -20,13 +27,11 @@
 @code {
     [Inject] private NavigationManager Navigation { get; set; } = default!;
 
+    private static Language Other => Language.Current.Other;
+
+    private string Address => Navigation.ToBaseRelativePath(Navigation.Uri);
+    private string OtherAddress => Other.AddressOf(Address) is { Length: > 0 } address ? address : "./";
+
     // Every page ends with the contact section, so on the page of a game this link stays there.
-    private string ContactLink
-    {
-        get
-        {
-            var address = Navigation.ToBaseRelativePath(Navigation.Uri).TrimEnd('/');
-            return address.StartsWith("games/") ? $"{address}/#contact" : "#contact";
-        }
-    }
+    private string ContactLink => $"{Language.Current.AddressOf(Address)}#contact";
 }

@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Murilo Carvalho portfolio" xml:space="preserve">
+    <value>Portfólio de Murilo Carvalho</value>
+  </data>
+  <data name="I'm a .NET / C# Developer and Technical Artist. I build software, games and shaders." xml:space="preserve">
+    <value>Sou desenvolvedor .NET / C# e Technical Artist. Crio software, jogos e shaders.</value>
+  </data>
+  <data name="All games" xml:space="preserve">
+    <value>Todos os jogos</value>
+  </data>
+  <data name="What I solved" xml:space="preserve">
+    <value>O que eu resolvi</value>
+  </data>
+  <data name="Hear it in the trailer on YouTube" xml:space="preserve">
+    <value>Ouvir no trailer, no YouTube</value>
+  </data>
+  <data name="Hear it" xml:space="preserve">
+    <value>Ouvir</value>
+  </data>
+  <data name="See how it was made on ArtStation" xml:space="preserve">
+    <value>Ver como foi feito no ArtStation</value>
+  </data>
+  <data name="Games I worked on" xml:space="preserve">
+    <value>Jogos em que trabalhei</value>
+  </data>
+  <data name="See what I did" xml:space="preserve">
+    <value>Ver o que eu fiz</value>
+  </data>
+  <data name="{0} on {1}" xml:space="preserve">
+    <value>{0} em {1}</value>
+  </data>
+  <data name="Made with {0}" xml:space="preserve">
+    <value>Feito com {0}</value>
+  </data>
+  <data name="A low-poly street from Heist &amp; Rush: four-color brick buildings, power lines with pigeons, and a delivery motorbike riding past" xml:space="preserve">
+    <value>Uma rua low-poly de Heist &amp; Rush: prédios de tijolo em quatro cores, fios de luz com pombos e uma moto de entrega passando</value>
+  </data>
+  <data name="Hi, I'm Murilo Carvalho." xml:space="preserve">
+    <value>Oi, sou Murilo Carvalho.</value>
+  </data>
+  <data name="See my games" xml:space="preserve">
+    <value>Ver meus jogos</value>
+  </data>
+  <data name="My services" xml:space="preserve">
+    <value>Meus serviços</value>
+  </data>
+  <data name="Interested, or just want to chat?" xml:space="preserve">
+    <value>Gostou, ou só quer conversar?</value>
+  </data>
+  <data name="Send me an email, or message me on LinkedIn or Instagram." xml:space="preserve">
+    <value>Me manda um e-mail, ou uma mensagem no LinkedIn ou no Instagram.</value>
+  </data>
+  <data name="Ink and watercolor drawing of a small crooked house with an orange roof" xml:space="preserve">
+    <value>Desenho em nanquim e aquarela de uma casinha torta com telhado laranja</value>
+  </data>
+  <data name="Murilo smiling and holding a colorful Aku Aku mask carved in wood" xml:space="preserve">
+    <value>Murilo sorrindo e segurando uma máscara colorida do Aku Aku entalhada em madeira</value>
+  </data>
+  <data name="I also love wood carving." xml:space="preserve">
+    <value>Também amo entalhar madeira.</value>
+  </data>
+  <data name="Do you live in Brazil? Why not commission a carving?" xml:space="preserve">
+    <value>Mora no Brasil? Que tal encomendar um entalhe?</value>
+  </data>
+  <data name="Sure, why not?" xml:space="preserve">
+    <value>Claro, por que não?</value>
+  </data>
+  <data name="Follow my carvings" xml:space="preserve">
+    <value>Acompanhe meus entalhes</value>
+  </data>
+  <data name="Well-used carving gouges with blue, red and orange handles, a mallet and wood shavings on a workbench" xml:space="preserve">
+    <value>Goivas bem usadas, com cabos azuis, vermelhos e laranja, um macete e lascas de madeira numa bancada</value>
+  </data>
+  <data name="A carved wooden Totoro holding an umbrella" xml:space="preserve">
+    <value>Um Totoro entalhado em madeira segurando um guarda-chuva</value>
+  </data>
+  <data name="A wooden Majora’s Mask with orange eyes and long spikes" xml:space="preserve">
+    <value>Uma Majora’s Mask de madeira com olhos laranja e espinhos compridos</value>
+  </data>
+  <data name="Majora’s Mask, restored" xml:space="preserve">
+    <value>Majora’s Mask, restaurada</value>
+  </data>
+  <data name="A block of wood with the head and cloak of Hornet roughly cut" xml:space="preserve">
+    <value>Um bloco de madeira com a cabeça e a capa da Hornet em corte bruto</value>
+  </data>
+  <data name="Hornet, work in progress" xml:space="preserve">
+    <value>Hornet, em andamento</value>
+  </data>
+  <data name="What I can do for you" xml:space="preserve">
+    <value>O que posso fazer por você</value>
+  </data>
+  <data name="Your artistic vision, built into your project." xml:space="preserve">
+    <value>Sua visão artística, dentro do seu projeto.</value>
+  </data>
+  <data name="You bring the vision, I make it work on screen. I also analyze and develop business software." xml:space="preserve">
+    <value>Você traz a visão, eu faço funcionar na tela. Também analiso e desenvolvo software para empresas.</value>
+  </data>
+  <data name="Tell me about your project" xml:space="preserve">
+    <value>Me conta do seu projeto</value>
+  </data>
+  <data name="A low-poly building, half as a plain gray model and half with the final painted style" xml:space="preserve">
+    <value>Um prédio low-poly, metade em modelo cinza e metade com a pintura final</value>
+  </data>
+  <data name="Plain model" xml:space="preserve">
+    <value>Modelo sem pintura</value>
+  </data>
+  <data name="With the style" xml:space="preserve">
+    <value>Com o estilo</value>
+  </data>
+  <data name="I model and paint realistic assets that fit the world of your game." xml:space="preserve">
+    <value>Eu modelo e pinto assets realistas que combinam com o mundo do seu jogo.</value>
+  </data>
+  <data name="Tell me what you need" xml:space="preserve">
+    <value>Me conta do que você precisa</value>
+  </data>
+  <data name="See how I made the plant" xml:space="preserve">
+    <value>Ver como fiz a planta</value>
+  </data>
+  <data name="Going for realistic?" xml:space="preserve">
+    <value>Quer algo realista?</value>
+  </data>
+  <data name="An office corner in Duck Thief with a realistic monstera, a wall clock, yellow pipes and a sunny garden behind the wall" xml:space="preserve">
+    <value>Um canto de escritório em Duck Thief com uma costela-de-adão realista, um relógio de parede, canos amarelos e um jardim ensolarado atrás da parede</value>
+  </data>
+  <data name="A corner of Duck Thief" xml:space="preserve">
+    <value>Um canto de Duck Thief</value>
+  </data>
+  <data name="I give it a mood and show players where to look." xml:space="preserve">
+    <value>Eu crio o clima da cena e mostro ao jogador para onde olhar.</value>
+  </data>
+  <data name="Tell me about your scene" xml:space="preserve">
+    <value>Me conta da sua cena</value>
+  </data>
+  <data name="See how I lit this one" xml:space="preserve">
+    <value>Ver como iluminei esta</value>
+  </data>
+  <data name="Flat scene?" xml:space="preserve">
+    <value>Cena sem vida?</value>
+  </data>
+  <data name="I can light it." xml:space="preserve">
+    <value>Eu ilumino.</value>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Antes</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>Depois</value>
+  </data>
+  <data name="Compare the scene before and after lighting" xml:space="preserve">
+    <value>Comparar a cena antes e depois da iluminação</value>
+  </data>
+  <data name="A witch's room in Witch Clicker after lighting: teal fog at the back and a pink glow over the cauldron" xml:space="preserve">
+    <value>O quarto da bruxa em Witch Clicker depois da iluminação: névoa azul-esverdeada ao fundo e um brilho rosa sobre o caldeirão</value>
+  </data>
+  <data name="The same room before lighting: flat colors, no shadows" xml:space="preserve">
+    <value>O mesmo quarto antes da iluminação: cores chapadas, sem sombras</value>
+  </data>
+  <data name="I make the 3D art for your game, or rework the assets you already have until they match." xml:space="preserve">
+    <value>Eu faço a arte 3D do seu jogo, ou ajusto os assets que você já tem até tudo combinar.</value>
+  </data>
+  <data name="Show me your prototype" xml:space="preserve">
+    <value>Me mostra seu protótipo</value>
+  </data>
+  <data name="See more of my 3D art" xml:space="preserve">
+    <value>Ver mais da minha arte 3D</value>
+  </data>
+  <data name="Still looks like a prototype?" xml:space="preserve">
+    <value>Ainda tem cara de protótipo?</value>
+  </data>
+  <data name="Prototype" xml:space="preserve">
+    <value>Protótipo</value>
+  </data>
+  <data name="Game" xml:space="preserve">
+    <value>Jogo</value>
+  </data>
+  <data name="Compare the prototype with the finished game" xml:space="preserve">
+    <value>Comparar o protótipo com o jogo pronto</value>
+  </data>
+  <data name="The same moment in the finished game: brick buildings, shops, power lines and a detailed rider" xml:space="preserve">
+    <value>O mesmo momento no jogo pronto: prédios de tijolo, lojas, fios de luz e um motoqueiro detalhado</value>
+  </data>
+  <data name="An early prototype of Heist &amp; Rush: a rider made of boxes on an empty road over flat green" xml:space="preserve">
+    <value>Um protótipo inicial de Heist &amp; Rush: um motoqueiro feito de caixas numa estrada vazia sobre um verde liso</value>
+  </data>
+  <data name="Automatic fixes can make things pop right in front of the player. I speed your game up and keep the look you worked for." xml:space="preserve">
+    <value>Correções automáticas podem fazer as coisas mudarem de repente na frente do jogador. Eu deixo seu jogo mais rápido e mantenho o visual que deu tanto trabalho.</value>
+  </data>
+  <data name="Tell me where it stutters" xml:space="preserve">
+    <value>Me conta onde trava</value>
+  </data>
+  <data name="See how I sped this one up" xml:space="preserve">
+    <value>Ver como acelerei este</value>
+  </data>
+  <data name="Game running slow?" xml:space="preserve">
+    <value>Jogo rodando lento?</value>
+  </data>
+  <data name="Automatic fix" xml:space="preserve">
+    <value>Correção automática</value>
+  </data>
+  <data name="Done with care" xml:space="preserve">
+    <value>Feito com cuidado</value>
+  </data>
+  <data name="Compare an automatic fix with my work" xml:space="preserve">
+    <value>Comparar uma correção automática com o meu trabalho</value>
+  </data>
+  <data name="A motorbike rides down a street. On the left, far buildings are flat, blurry pictures that suddenly turn into 3D. On the right, every building looks right all the way." xml:space="preserve">
+    <value>Uma moto anda por uma rua. À esquerda, os prédios distantes são imagens planas e borradas que de repente viram 3D. À direita, todos os prédios ficam certos o caminho inteiro.</value>
+  </data>
+  <data name="I analyze your data, find the cause and help you solve it. For games and for traditional businesses too." xml:space="preserve">
+    <value>Eu analiso seus dados, encontro a causa e ajudo a resolver. Para jogos e também para empresas tradicionais.</value>
+  </data>
+  <data name="Tell me the problem" xml:space="preserve">
+    <value>Me conta o problema</value>
+  </data>
+  <data name="See how I studied players" xml:space="preserve">
+    <value>Ver como estudei jogadores</value>
+  </data>
+  <data name="Have a problem you can’t figure out?" xml:space="preserve">
+    <value>Tem um problema que você não consegue decifrar?</value>
+  </data>
+  <data name="Yes, pigeons play games." xml:space="preserve">
+    <value>Sim, pombos também jogam.</value>
+  </data>
+  <data name="Are you pigeonphobic?" xml:space="preserve">
+    <value>Você tem pombofobia?</value>
+  </data>
+  <data name="A pigeon from Heist &amp; Rush, looking annoyed" xml:space="preserve">
+    <value>Um pombo de Heist &amp; Rush com cara de poucos amigos</value>
+  </data>
+  <data name="Example data." xml:space="preserve">
+    <value>Dados de exemplo.</value>
+  </data>
+  <data name="A three-storey low-poly building turning as its colors change" xml:space="preserve">
+    <value>Um prédio low-poly de três andares girando enquanto as cores mudam</value>
+  </data>
+  <data name="One mesh." xml:space="preserve">
+    <value>Uma malha.</value>
+  </data>
+  <data name="Four paint jobs." xml:space="preserve">
+    <value>Quatro pinturas.</value>
+  </data>
+  <data name="I modeled this building once, then hand-painted four color variations in 128 px pixel art." xml:space="preserve">
+    <value>Modelei este prédio uma vez e pintei à mão quatro variações de cor, em pixel art de 128 px.</value>
+  </data>
+  <data name="Building colors" xml:space="preserve">
+    <value>Cores do prédio</value>
+  </data>
+  <data name="Sections" xml:space="preserve">
+    <value>Seções</value>
+  </data>
+  <data name="Games" xml:space="preserve">
+    <value>Jogos</value>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>Serviços</value>
+  </data>
+  <data name="Carving" xml:space="preserve">
+    <value>Entalhe</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Contato</value>
+  </data>
+  <data name="Red" xml:space="preserve">
+    <value>Vermelho</value>
+  </data>
+  <data name="Mustard" xml:space="preserve">
+    <value>Mostarda</value>
+  </data>
+  <data name="Navy" xml:space="preserve">
+    <value>Azul-marinho</value>
+  </data>
+  <data name="Green" xml:space="preserve">
+    <value>Verde</value>
+  </data>
+  <data name="Godot 4, WebGL2" xml:space="preserve">
+    <value>Godot 4, WebGL2</value>
+  </data>
+  <data name="Technical Artist, 2026" xml:space="preserve">
+    <value>Technical Artist, 2026</value>
+  </data>
+  <data name="A low-poly motorbike runner with a DS‑era look. It runs in the browser." xml:space="preserve">
+    <value>Um runner de moto low-poly com visual da era do DS. Roda no navegador.</value>
+  </data>
+  <data name="In the game, the rider reaches a crossing with cars, traffic lights and brick buildings on both sides" xml:space="preserve">
+    <value>No jogo, o motoqueiro chega a um cruzamento com carros, semáforos e prédios de tijolo dos dois lados</value>
+  </data>
+  <data name="Low-poly motorbike rider in front of two small buildings joined by power lines with pigeons" xml:space="preserve">
+    <value>Motoqueiro low-poly na frente de dois prédios pequenos ligados por fios de luz com pombos</value>
+  </data>
+  <data name="Play on itch.io" xml:space="preserve">
+    <value>Jogar no itch.io</value>
+  </data>
+  <data name="View on ArtStation" xml:space="preserve">
+    <value>Ver no ArtStation</value>
+  </data>
+  <data name="A DS-era look, live in a browser" xml:space="preserve">
+    <value>O visual da era do DS, ao vivo no navegador</value>
+  </data>
+  <data name="I set the style in Blender, then matched it in the game." xml:space="preserve">
+    <value>Defini o estilo no Blender e depois reproduzi no jogo.</value>
+  </data>
+  <data name="The motorbike rides toward a crossing with cars and brick buildings" xml:space="preserve">
+    <value>A moto segue para um cruzamento com carros e prédios de tijolo</value>
+  </data>
+  <data name="About 270 draw calls, cut to 50" xml:space="preserve">
+    <value>De cerca de 270 draw calls para 50</value>
+  </data>
+  <data name="Each color is one draw call. I profiled it with Intel VTune." xml:space="preserve">
+    <value>Cada cor é uma draw call. Medi o desempenho com o Intel VTune.</value>
+  </data>
+  <data name="Two frames of the street where each color is one draw call: 248 before, 36 now" xml:space="preserve">
+    <value>Dois quadros da rua em que cada cor é uma draw call: 248 antes, 36 agora</value>
+  </data>
+  <data name="Unity" xml:space="preserve">
+    <value>Unity</value>
+  </data>
+  <data name="Technical Artist, 2024–⁠25" xml:space="preserve">
+    <value>Technical Artist, 2024–⁠25</value>
+  </data>
+  <data name="Technical Artist at Cavylabs, 2024 to early 2025. Released in 2026." xml:space="preserve">
+    <value>Technical Artist na Cavylabs, de 2024 ao início de 2025. Lançado em 2026.</value>
+  </data>
+  <data name="A sci-fi roguelike where you assemble combat robots and fight with card decks." xml:space="preserve">
+    <value>Um roguelike de ficção científica em que você monta robôs de combate e luta com baralhos de cartas.</value>
+  </data>
+  <data name="A red robot faces a blue crystal robot in a packed arena" xml:space="preserve">
+    <value>Um robô vermelho encara um robô de cristal azul numa arena lotada</value>
+  </data>
+  <data name="View on Steam" xml:space="preserve">
+    <value>Ver na Steam</value>
+  </data>
+  <data name="Shaders that reach the art director’s vision" xml:space="preserve">
+    <value>Shaders que alcançam a visão da direção de arte</value>
+  </data>
+  <data name="I researched rendering techniques and wrote them in HLSL." xml:space="preserve">
+    <value>Pesquisei técnicas de renderização e escrevi os shaders em HLSL.</value>
+  </data>
+  <data name="A robot lands a glowing punch on a blue crystal robot in the arena" xml:space="preserve">
+    <value>Um robô acerta um soco brilhante num robô de cristal azul na arena</value>
+  </data>
+  <data name="Fights that are easy to read" xml:space="preserve">
+    <value>Lutas fáceis de entender</value>
+  </data>
+  <data name="I reviewed character scale, effect size and color, and tuned the baked lighting." xml:space="preserve">
+    <value>Revisei a escala dos personagens, o tamanho e a cor dos efeitos, e ajustei a iluminação pré-calculada.</value>
+  </data>
+  <data name="A blue crystal robot stands out against the dark arena" xml:space="preserve">
+    <value>Um robô de cristal azul se destaca na arena escura</value>
+  </data>
+  <data name="Unity, Crazy Web Game Jam 2024" xml:space="preserve">
+    <value>Unity, Crazy Web Game Jam 2024</value>
+  </data>
+  <data name="Technical Artist, 2024" xml:space="preserve">
+    <value>Technical Artist, 2024</value>
+  </data>
+  <data name="A cozy witch clicker that turns into wave survival, made in one week." xml:space="preserve">
+    <value>Um clicker de bruxa aconchegante que vira sobrevivência em ondas, feito em uma semana.</value>
+  </data>
+  <data name="A small witch at a bubbling cauldron, surrounded by pumpkins and candles" xml:space="preserve">
+    <value>Uma bruxinha num caldeirão borbulhante, cercada de abóboras e velas</value>
+  </data>
+  <data name="Watch the trailer" xml:space="preserve">
+    <value>Ver o trailer</value>
+  </data>
+  <data name="A dark room that feels cozy" xml:space="preserve">
+    <value>Um quarto escuro e aconchegante</value>
+  </data>
+  <data name="Baked lights set the mood. Dynamic lights bring out the witch." xml:space="preserve">
+    <value>As luzes pré-calculadas criam o clima. As dinâmicas destacam a bruxa.</value>
+  </data>
+  <data name="The witch’s room split in two: flat, with no lighting, on the left, and finished on the right" xml:space="preserve">
+    <value>O quarto da bruxa dividido em dois: sem iluminação à esquerda e pronto à direita</value>
+  </data>
+  <data name="Different asset packs, one style" xml:space="preserve">
+    <value>Pacotes de assets diferentes, um estilo só</value>
+  </data>
+  <data name="I adapted the shaders of Stylized Dungeon Pack and KayKit." xml:space="preserve">
+    <value>Adaptei os shaders do Stylized Dungeon Pack e do KayKit.</value>
+  </data>
+  <data name="The battle garden, with purple stone and orange trees" xml:space="preserve">
+    <value>O jardim de batalha, com pedra roxa e árvores laranja</value>
+  </data>
+  <data name="Spells and hits that players notice" xml:space="preserve">
+    <value>Magias e golpes que o jogador percebe</value>
+  </data>
+  <data name="I customized the effects for spells and damage." xml:space="preserve">
+    <value>Personalizei os efeitos de magia e de dano.</value>
+  </data>
+  <data name="The witch in battle, surrounded by skulls and pumpkins" xml:space="preserve">
+    <value>A bruxa em batalha, cercada de caveiras e abóboras</value>
+  </data>
+  <data name="Unreal Engine" xml:space="preserve">
+    <value>Unreal Engine</value>
+  </data>
+  <data name="Developer and Technical Artist, 2024" xml:space="preserve">
+    <value>Desenvolvimento e Technical Art, 2024</value>
+  </data>
+  <data name="A game jam project that I later remastered in Unreal Engine." xml:space="preserve">
+    <value>Um projeto de game jam que depois remasterizei na Unreal Engine.</value>
+  </data>
+  <data name="Scene from Duck Thief" xml:space="preserve">
+    <value>Cena de Duck Thief</value>
+  </data>
+  <data name="View on itch.io" xml:space="preserve">
+    <value>Ver no itch.io</value>
+  </data>
+  <data name="A jam game, remastered in Unreal" xml:space="preserve">
+    <value>Um jogo de jam, remasterizado na Unreal</value>
+  </data>
+  <data name="Same game, with the care the jam had no time for." xml:space="preserve">
+    <value>O mesmo jogo, com o cuidado que não coube no tempo da jam.</value>
+  </data>
+  <data name="An office level seen from above, with guards, plants and yellow pipes" xml:space="preserve">
+    <value>Uma fase de escritório vista de cima, com guardas, plantas e canos amarelos</value>
+  </data>
+  <data name="Guards that get simpler from far away" xml:space="preserve">
+    <value>Guardas que ficam mais simples de longe</value>
+  </data>
+  <data name="Five levels of detail for each one." xml:space="preserve">
+    <value>Cinco níveis de detalhe para cada um.</value>
+  </data>
+  <data name="Five versions of the same guard, each with fewer polygons" xml:space="preserve">
+    <value>Cinco versões do mesmo guarda, cada uma com menos polígonos</value>
+  </data>
+  <data name="Its own hand-painted look" xml:space="preserve">
+    <value>Visual próprio, pintado à mão</value>
+  </data>
+  <data name="Modeled in Blender and painted in Substance 3D Painter, with some Quixel assets." xml:space="preserve">
+    <value>Modelado no Blender e pintado no Substance 3D Painter, com alguns assets da Quixel.</value>
+  </data>
+  <data name="A monstera plant in the game, its painted texture and its high-poly leaf" xml:space="preserve">
+    <value>Uma costela-de-adão no jogo, a textura pintada e a folha em high-poly</value>
+  </data>
+  <data name="A whole elevator in one texture" xml:space="preserve">
+    <value>Um elevador inteiro em uma textura</value>
+  </data>
+  <data name="Everything fits in 1024 pixels." xml:space="preserve">
+    <value>Tudo cabe em 1024 pixels.</value>
+  </data>
+  <data name="The elevator in the game, its model and its texture layout" xml:space="preserve">
+    <value>O elevador no jogo, o modelo e a organização da textura</value>
+  </data>
+  <data name="Unity, Android, in Portuguese" xml:space="preserve">
+    <value>Unity, Android, em português</value>
+  </data>
+  <data name="Developer, 2022" xml:space="preserve">
+    <value>Desenvolvimento, 2022</value>
+  </data>
+  <data name="Developer, 2022. My final project in Computer Science at UNESP." xml:space="preserve">
+    <value>Desenvolvimento, 2022. Meu TCC em Ciência da Computação na UNESP.</value>
+  </data>
+  <data name="Pong made for people with visual impairments. You can play it without seeing the screen." xml:space="preserve">
+    <value>Pong feito para pessoas com deficiência visual. Dá para jogar sem ver a tela.</value>
+  </data>
+  <data name="View on Game Jolt" xml:space="preserve">
+    <value>Ver no Game Jolt</value>
+  </data>
+  <data name="Read the thesis" xml:space="preserve">
+    <value>Ler o TCC</value>
+  </data>
+  <data name="You can play it without seeing" xml:space="preserve">
+    <value>Dá para jogar sem ver</value>
+  </data>
+  <data name="The game describes itself in Portuguese, so it starts by asking for headphones." xml:space="preserve">
+    <value>O jogo se descreve em português, por isso começa pedindo fones de ouvido.</value>
+  </data>
+  <data name="Game screen with a large headphones icon and a message in Portuguese asking the player to use headphones" xml:space="preserve">
+    <value>Tela do jogo com um ícone grande de fone e uma mensagem pedindo para usar fones de ouvido</value>
+  </data>
+  <data name="A menu that is easy to see" xml:space="preserve">
+    <value>Um menu fácil de enxergar</value>
+  </data>
+  <data name="Few options, large, in high contrast." xml:space="preserve">
+    <value>Poucas opções, grandes e em alto contraste.</value>
+  </data>
+  <data name="Main menu in Portuguese with three large options: play, tutorial and quit. Play is highlighted in red" xml:space="preserve">
+    <value>Menu principal com três opções grandes: jogar, tutorial e sair. Jogar está destacado em vermelho</value>
+  </data>
+  <data name="Tested with real players" xml:space="preserve">
+    <value>Testado com jogadores de verdade</value>
+  </data>
+  <data name="They called it intuitive and fun." xml:space="preserve">
+    <value>Eles acharam intuitivo e divertido.</value>
+  </data>
+  <data name="A match on a phone: white paddles at the top and bottom, a red ball and the score" xml:space="preserve">
+    <value>Uma partida no celular: raquetes brancas em cima e embaixo, uma bola vermelha e o placar</value>
+  </data>
+  <data name="Unity, Game Jaaj 5" xml:space="preserve">
+    <value>Unity, Game Jaaj 5</value>
+  </data>
+  <data name="Programmer and Sound Designer, 2021" xml:space="preserve">
+    <value>Programação e Sound Design, 2021</value>
+  </data>
+  <data name="Enemy Programmer and Sound Designer, TeamShrimp, 2021" xml:space="preserve">
+    <value>Programação de inimigos e Sound Design, TeamShrimp, 2021</value>
+  </data>
+  <data name="A 2D pixel art platformer. A stranded sailor must keep one oil lamp lit to survive the night in a haunted lighthouse." xml:space="preserve">
+    <value>Um jogo de plataforma 2D em pixel art. Um marinheiro náufrago precisa manter um lampião a óleo aceso para sobreviver à noite num farol assombrado.</value>
+  </data>
+  <data name="A small sailboat glowing in the dark sea at night" xml:space="preserve">
+    <value>Um pequeno barco a vela brilhando no mar escuro, à noite</value>
+  </data>
+  <data name="The sailor stands by an oil barrel on a wooden platform, in a circle of warm light inside the dark lighthouse" xml:space="preserve">
+    <value>O marinheiro ao lado de um barril de óleo numa plataforma de madeira, num círculo de luz quente dentro do farol escuro</value>
+  </data>
+  <data name="Ghosts that threaten the player" xml:space="preserve">
+    <value>Fantasmas que ameaçam o jogador</value>
+  </data>
+  <data name="I programmed the enemy behavior." xml:space="preserve">
+    <value>Programei o comportamento dos inimigos.</value>
+  </data>
+  <data name="A black ghost with a long tail watches the sailor from a shelf while the sailor stands by an oil barrel" xml:space="preserve">
+    <value>Um fantasma preto de cauda longa observa o marinheiro de uma prateleira, enquanto ele está ao lado de um barril de óleo</value>
+  </data>
+  <data name="The sound of the night" xml:space="preserve">
+    <value>O som da noite</value>
+  </data>
+  <data name="I designed the sound: I chose the effects, made some of them and programmed when they play." xml:space="preserve">
+    <value>Fiz o sound design: escolhi os efeitos, criei alguns e programei quando eles tocam.</value>
+  </data>
+  <data name="A small sailboat glowing in the dark sea" xml:space="preserve">
+    <value>Um pequeno barco a vela brilhando no mar escuro</value>
+  </data>
+</root>

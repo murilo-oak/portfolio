@@ -1,5 +1,5 @@
 <div class="card">
-    <a class="row" href="games/@Game.Slug/" style="--c:@Game.Color">
+    <a class="row" href="@(Language.Current.Folder)games/@Game.Slug/" style="--c:@Game.Color">
         <span class="art">
             @if (Game.Cover is null)
             {
@@ -7,23 +7,23 @@
             }
             else
             {
-                <img src="@($"img/c/{Game.Slug}-800.webp")" srcset="@PictureSizes(Game.Slug)" sizes="@Sizes" alt="@(Game.CardAlt ?? Game.Cover.Alt)">
+                <img src="@($"img/c/{Game.Slug}-800.webp")" srcset="@PictureSizes(Game.Slug)" sizes="@Sizes" alt="@T[Game.CardAlt ?? Game.Cover.Alt]">
             }
             @if (Game.HasHoverPicture)
             {
                 @* site.css hides it, and home.js loads it only when a mouse or the keyboard reaches the list. *@
                 <img class="peek" data-srcset="@PictureSizes(Game.Slug + "-2")" sizes="@Sizes" alt="">
             }
-            <span class="go"><b>See what I did</b><Icon Shape="M5 12h13M12.5 6l6 6-6 6" /></span>
+            <span class="go"><b>@T["See what I did"]</b><Icon Shape="M5 12h13M12.5 6l6 6-6 6" /></span>
         </span>
         <span class="t">@Game.Title</span>
-        <span class="r"><EngineIcon Engine="@Game.Engine" Named="true" />@Game.Role</span>
+        <span class="r"><EngineIcon Engine="@Game.Engine" Named="true" />@T[Game.Role]</span>
     </a>
     <div class="on">
         @foreach (var link in Game.Links.Where(link => link.OnCard))
         {
             var website = Website.For(link.Url);
-            <a href="@link.Url" title="@website.Name" aria-label="@Game.Title on @website.Name"><Icon Shape="@website.Icon" /></a>
+            <a href="@link.Url" title="@website.Name" aria-label="@T["{0} on {1}", Game.Title, website.Name]"><Icon Shape="@website.Icon" /></a>
         }
     </div>
 </div>

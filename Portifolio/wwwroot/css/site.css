@@ -87,6 +87,14 @@ nav {
 nav a:hover {
   text-decoration: underline;
 }
+.lang {
+  gap: 0.6em;
+}
+.lang span:not(.other) {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 2px;
+}
 .btn {
   display: inline-flex;
   align-items: center;
@@ -223,12 +231,32 @@ footer p {
     transform: rotate(9deg);
   }
 }
-@media (max-width: 480px) {
+@media (max-width: 560px) {
   header {
     font-size: 15px;
   }
   nav {
     gap: 12px;
+  }
+  /* Only the language to change to, to fit beside the links. */
+  .lang span:not(.other) {
+    display: none;
+  }
+}
+@media (max-width: 375px) {
+  header {
+    font-size: 14px;
+  }
+  nav {
+    gap: 9px;
+  }
+}
+@media (max-width: 345px) {
+  header {
+    font-size: 13px;
+  }
+  nav {
+    gap: 7px;
   }
 }
 .green {
@@ -1182,6 +1210,17 @@ img {
   }
   .coo span::after {
     top: 26px;
+  }
+}
+@media (max-width: 385px) {
+  .coo span {
+    font-size: 14px;
+  }
+}
+@media (max-width: 345px) {
+  .coo span {
+    padding: 9px 10px 10px;
+    font-size: 12px;
   }
 }
 .plot .top {
