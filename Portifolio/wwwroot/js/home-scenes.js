@@ -308,13 +308,15 @@ export async function buildHomeScenes() {
   {
     // The street
     // in a narrower window the houses step down and to the right, away from the links
-    const near = w => Math.min(1, Math.max(0, (1500 - w) / 300));
+    const near = w => Math.min(1, Math.max(0, (1500 - w) / 300)),
+      // phones and upright tablets: the text goes above the street, and the bike rides below the houses
+      upright = (w, h) => w < 760 || w < h * 1.3;
     const S = stage(
         $('#street'),
         [-20, 17, 20],
-        (w, h) => (w < 760 ? 16.6 : 12.5 + 2 * near(w)),
+        (w, h) => (upright(w, h) ? 16.6 : 12.5 + 2 * near(w)),
         (w, h) =>
-          w < 760
+          upright(w, h)
             ? [
                 0.45,
                 Math.min(
@@ -353,7 +355,10 @@ export async function buildHomeScenes() {
       last = 0;
     const camX = S.c.position.x,
       up = new Array(14).fill(0);
-    const words = $('.street .words');
+    const words = $('.street .words'),
+      cv = $('#street'),
+      // where the bike rides, seen from the camera: further back in a squarer window, so it stays in view
+      rideAt = (w, h) => (upright(w, h) ? -5 + e * 2 : 3 - Math.max(0, 1.6 - w / h) * 10 + e * 5);
     let e = 0,
       start = 0;
     addScene({
@@ -379,7 +384,7 @@ export async function buildHomeScenes() {
         const now = grown + e + innerWidth + 'x' + innerHeight;
         if (now === was) return;
         was = now;
-        u.bike.value.set(go + (innerWidth < 760 ? -5 + e * 2 : 3 + e * 5), Math.abs(Math.sin(go * 2.2)) * 0.05);
+        u.bike.value.set(go + rideAt(cv.clientWidth, cv.clientHeight), Math.abs(Math.sin(go * 2.2)) * 0.05);
         words.style.transform = `translateY(${-e * innerHeight * 0.55}px)`;
         words.style.opacity = 1 - clamp((e - 0.14) * 3);
         words.style.visibility = e > 0.48 ? 'hidden' : '';
