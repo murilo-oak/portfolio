@@ -1,0 +1,6 @@
+Copyright (c) Murilo Carvalho. All rights reserved.
+
+The 3D models in this folder and their textures were created by Murilo Carvalho.
+
+They may not be sold or distributed commercially, on their own or as part of another product,
+without written permission from the author.

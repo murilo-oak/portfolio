@@ -36,6 +36,10 @@ dotnet run -- export ../release
 
 Each push to `main` or `master` publishes the site on GitHub Pages.
 
+## 3D models
+
+I created the 3D models in this repository. They may not be sold or distributed commercially, on their own or as part of another product, without my written permission. See [their license](Portifolio/wwwroot/models/LICENSE.txt).
+
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/murilo-carvalho/)
