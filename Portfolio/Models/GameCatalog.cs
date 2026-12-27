@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace Portifolio.Models;
+namespace Portfolio.Models;
 
 /// <summary>Reads the games once, when the program starts.</summary>
 public class GameCatalog

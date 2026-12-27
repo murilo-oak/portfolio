@@ -1,6 +1,6 @@
-using Portifolio.Models;
+using Portfolio.Models;
 
-namespace Portifolio;
+namespace Portfolio;
 
 /// <summary>
 /// Saves the site as plain files. Visitors get ready-made HTML, so they never wait for .NET to download.

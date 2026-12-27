@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Localization;
 using Microsoft.AspNetCore.StaticFiles;
 using Microsoft.Extensions.WebEncoders;
-using Portifolio;
-using Portifolio.Models;
+using Portfolio;
+using Portfolio.Models;
 using System.Text.Encodings.Web;
 using System.Text.Unicode;
 

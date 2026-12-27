@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Components;
 using System.Security.Cryptography;
 
-namespace Portifolio;
+namespace Portfolio;
 
 /// <summary>
 /// Adds a version to the address of each style and script, such as css/site.css?v=1a2b3c4d. It changes with the file,

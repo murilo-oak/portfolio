@@ -1,4 +1,4 @@
-namespace Portifolio.Models;
+namespace Portfolio.Models;
 
 /// <summary>A game I worked on. The list lives in Data/games.json, and each game gets a page of its own.</summary>
 public record Game

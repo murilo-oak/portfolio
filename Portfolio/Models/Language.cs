@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace Portifolio.Models;
+namespace Portfolio.Models;
 
 /// <summary>A language of the site. English lives at the root, and each other language in a folder of its own.</summary>
 /// <param name="Code">The culture, also used in the lang attribute.</param>

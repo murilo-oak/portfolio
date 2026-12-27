@@ -24,7 +24,7 @@ jobs:
 
       # Project sites are served from /<repository-name>/
       - name: Save every page as HTML
-        working-directory: Portifolio
+        working-directory: Portfolio
         run: |
           REPO="${{ github.event.repository.name }}"
           if [[ "$REPO" == *.github.io ]]; then BASE="/"; else BASE="/$REPO/"; fi

@@ -1,4 +1,4 @@
-namespace Portifolio.Models;
+namespace Portfolio.Models;
 
 /// <summary>A website I link to, with its name and icon.</summary>
 public record Website(string Name, string Icon)

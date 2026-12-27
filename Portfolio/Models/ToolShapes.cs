@@ -1,4 +1,4 @@
-namespace Portifolio.Models;
+namespace Portfolio.Models;
 
 /// <summary>The icons of the tools I work with, each drawn in a 24 by 24 box.</summary>
 public static class ToolShapes

@@ -1,4 +1,4 @@
-namespace Portifolio.Models;
+namespace Portfolio.Models;
 
 /// <summary>The shapes of the small icons, each drawn in a 24 by 24 box.</summary>
 public static class IconShapes
