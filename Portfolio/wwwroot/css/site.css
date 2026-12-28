@@ -698,6 +698,13 @@ footer .lead {
     margin: 0 -28px -10px 0;
   }
 }
+/* Buttons that turn dark on hover. The background fades and the text changes at once in the middle,
+   because if both faded they would meet at the same gray and the text would vanish. */
+@property --dark {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
 .links {
   gap: 12px;
 }
@@ -709,9 +716,9 @@ footer .lead {
   border-radius: 99px;
   font-weight: 600;
   text-decoration: none;
-  transition:
-    background 0.2s,
-    color 0.2s;
+  background: color-mix(in srgb, var(--ink) calc(var(--dark) * 100%), transparent);
+  color: color-mix(in srgb, var(--cream) clamp(0%, (var(--dark) - 0.55) * 1000000000%, 100%), var(--ink));
+  transition: --dark 0.2s;
 }
 .links svg {
   width: 22px;
@@ -719,8 +726,7 @@ footer .lead {
   fill: currentColor;
 }
 .links a:hover {
-  background: var(--ink);
-  color: var(--cream);
+  --dark: 1;
 }
 @media (max-width: 420px) {
   .links {
@@ -920,9 +926,9 @@ footer .lead {
   height: 44px;
   border: 2px solid #1b1a1f2e;
   border-radius: 50%;
-  transition:
-    background 0.2s,
-    color 0.2s;
+  background: color-mix(in srgb, var(--ink) calc(var(--dark) * 100%), transparent);
+  color: color-mix(in srgb, var(--cream) clamp(0%, (var(--dark) - 0.55) * 1000000000%, 100%), var(--ink));
+  transition: --dark 0.2s;
 }
 .on svg {
   width: 21px;
@@ -930,8 +936,7 @@ footer .lead {
   fill: currentColor;
 }
 .on a:hover {
-  background: var(--ink);
-  color: var(--cream);
+  --dark: 1;
 }
 .row .art {
   position: relative;
@@ -1458,18 +1463,17 @@ img {
   border-radius: 99px;
   font-weight: 600;
   text-decoration: none;
-  transition:
-    background 0.2s,
-    color 0.2s;
+  background: color-mix(in srgb, var(--ink) calc(var(--dark) * 100%), transparent);
+  color: color-mix(in srgb, var(--cream) clamp(0%, (var(--dark) - 0.55) * 1000000000%, 100%), var(--ink));
+  transition: --dark 0.2s;
 }
 .insta svg {
   width: 22px;
   height: 22px;
   fill: currentColor;
 }
-.insta:hover {
-  background: var(--ink);
-  color: var(--cream);
+.maker .insta:hover {
+  --dark: 1;
 }
 .tools {
   display: block;
