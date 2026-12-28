@@ -5,6 +5,8 @@
   --ink: #1b1a1f;
   --red: #b8201f;
   --orange: #e9a15b;
+  /* The height of the screen, for everything that makes the page longer. js/screen.js holds it still on touch screens. */
+  --screen: 100vh;
 }
 * {
   box-sizing: border-box;
@@ -201,8 +203,9 @@ footer p {
     animation: none !important;
   }
   .street,
-  .paint {
-    height: calc(100vh - 56px);
+  .paint,
+  .stage {
+    height: calc(var(--screen) - 56px);
   }
   .stage {
     position: relative;
@@ -271,12 +274,12 @@ footer p {
   max-width: 34ch;
 }
 .street {
-  height: 210vh;
+  height: calc(var(--screen) * 2.1);
   background: var(--cream);
 }
 @media (prefers-reduced-motion: reduce) {
   .street {
-    height: calc(100vh - 56px);
+    height: calc(var(--screen) - 56px);
   }
 }
 .stage canvas {
@@ -317,7 +320,7 @@ footer p {
   color: #fff;
 }
 .paint {
-  height: 320vh;
+  height: calc(var(--screen) * 3.2);
   background: #f1c27d;
   transition: background 0.5s;
 }
@@ -481,7 +484,7 @@ footer p {
 }
 .top .art {
   aspect-ratio: 1;
-  max-height: 72vh;
+  max-height: calc(var(--screen) * 0.72);
   width: 100%;
   border-radius: 24px;
   overflow: hidden;
@@ -492,7 +495,7 @@ footer p {
 .top.wide .art {
   aspect-ratio: 16/9;
   order: -1;
-  max-height: 54vh;
+  max-height: calc(var(--screen) * 0.54);
 }
 .back {
   display: inline-flex;
@@ -653,7 +656,7 @@ footer p {
   display: block;
   width: 100%;
   aspect-ratio: 1/1;
-  max-height: 74vh;
+  max-height: calc(var(--screen) * 0.74);
   cursor: ew-resize;
   touch-action: pan-y;
 }

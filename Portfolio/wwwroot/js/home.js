@@ -1,6 +1,7 @@
 import { calm, $ } from './common.js';
 import { start, redraw } from './scene.js';
 import { buildHomeScenes } from './home-scenes.js';
+import './screen.js';
 import './compare.js';
 import './race.js';
 import './pigeons.js';
