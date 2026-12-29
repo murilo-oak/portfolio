@@ -7,7 +7,9 @@
 @if (game is not null)
 {
     <PageTitle>@game.Title | Murilo Carvalho</PageTitle>
-    <HeadContent><meta name="description" content="@T[game.Summary]"></HeadContent>
+    <HeadContent>
+        <LinkPreview Title="@($"{game.Title} | Murilo Carvalho")" Description="@T[game.Summary]" />
+    </HeadContent>
 
     <article id="game" style="--c:@game.Color">
         <section class="@(game.Cover is { Wide: true } ? "band top wide" : "band top")">

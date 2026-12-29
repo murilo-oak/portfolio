@@ -1,0 +1,26 @@
+@* The card that WhatsApp, LinkedIn and other apps show when someone shares a link to the page. Goes inside HeadContent. *@
+@inject SiteOptions Site
+@inject FileVersions Files
+@inject NavigationManager Navigation
+
+<meta name="description" content="@Description">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Murilo Carvalho">
+<meta property="og:locale" content="@Language.Current.Code.Replace('-', '_')">
+<meta property="og:title" content="@Title">
+<meta property="og:description" content="@Description">
+<meta property="og:url" content="@(Site.Address + Language.Current.AddressOf(Page))">
+<meta property="og:image" content="@(Site.Address + Files.AddressOf(Picture))">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="@T["A street of colorful low-poly buildings with a motorbike riding by"]">
+<meta name="twitter:card" content="summary_large_image">
+
+@code {
+    [Parameter, EditorRequired] public required string Title { get; set; }
+    [Parameter, EditorRequired] public required string Description { get; set; }
+
+    private string Page => Navigation.ToBaseRelativePath(Navigation.Uri);
+    private static string Picture => $"img/link-preview-{Language.Current.ShortName.ToLowerInvariant()}.jpg";
+}
